@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aston CS Research Explorer</title>
+  <meta name="description" content="Explore and visualise research expertise across the School of Computer Science and Digital Technologies at Aston University." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23003082'/><text x='16' y='22' text-anchor='middle' font-family='Arial' font-size='18' font-weight='bold' fill='white'>A</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- preconnect speeds up the Google Fonts request slightly -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ========== Navigation ========== -->
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">
+    <div class="brand-icon">A</div>
+    CS Research Explorer
+  </a>
+  <button class="nav-hamburger" aria-label="Toggle navigation">&#9776;</button>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="researchers.html">Researchers</a></li>
+    <li><a href="network.html">Network</a></li>
+    <li><a href="map.html">Global Map</a></li>
+    <li><a href="topics.html">Topics</a></li>
+  </ul>
+</nav>
+
+<!-- ========== Hero ========== -->
+<!-- Big intro section at the top - has the main search bar -->
+<section class="page-hero">
+  <h1>Aston CS Research Explorer</h1>
+  <p>Explore and visualise research expertise across the School of Computer Science &amp; Digital Technologies</p>
+  <div class="search-wrapper">
+    <span class="search-icon">&#128269;</span>
+    <input type="text" id="hero-search" placeholder="Search researchers, topics, keywords…" autocomplete="off" />
+    <!-- dropdown is populated dynamically in the script below -->
+    <div class="search-results-dropdown" id="hero-search-results"></div>
+  </div>
+</section>
+
+<!-- ========== Main Content ========== -->
+<main class="main-content">
+
+  <!-- Stats bar - numbers filled in via JS once data loads -->
+  <div class="stats-grid" id="stats-grid">
+    <div class="stat-card">
+      <div class="stat-value" id="stat-researchers">—</div>
+      <div class="stat-label">Researchers</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-pubs">—</div>
+      <!-- "preview" because the portal only shows 5 pubs per profile -->
+      <div class="stat-label">Publications (preview)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-keywords">—</div>
+      <div class="stat-label">Research Topics</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-connections">—</div>
+      <div class="stat-label">Researcher Connections</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-citations">—</div>
+      <!-- sample because we only have the 5 visible pubs per person -->
+      <div class="stat-label">Citations (sample)</div>
+    </div>
+  </div>
+
+  <!-- Keyword Cloud - top 60 topics, scaled by frequency -->
+  <div class="section-header">
+    <h2>Research Topic Cloud</h2>
+    <a href="topics.html">Browse all topics →</a>
+  </div>
+  <div class="keyword-cloud" id="keyword-cloud">
+    <div class="loading"><div class="loading-spinner"></div>Loading topics…</div>
+  </div>
+
+  <!-- Department overview on the left, bar chart on the right -->
+  <div class="two-col" style="margin-top:2.5rem;">
+
+    <div>
+      <div class="section-header">
+        <h2>Departments</h2>
+      </div>
+      <div id="dept-cards"></div>
+    </div>
+
+    <!-- Chart.js horizontal bar chart showing most common research areas -->
+    <div>
+      <div class="section-header">
+        <h2>Top Research Areas</h2>
+      </div>
+      <div class="viz-panel">
+        <div class="viz-body" style="padding:1.5rem;">
+          <div class="chart-container">
+            <canvas id="topics-chart"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Show first 8 researchers as a taster - "View all" goes to researchers.html -->
+  <div class="section-header">
+    <h2>Researchers</h2>
+    <a href="researchers.html">View all →</a>
+  </div>
+  <div class="researchers-grid" id="featured-researchers">
+    <div class="loading" style="grid-column:1/-1"><div class="loading-spinner"></div>Loading researchers…</div>
+  </div>
+
+  <!-- Small preview of the D3 network - full version is on network.html -->
+  <div class="section-header">
+    <h2>Collaboration Network Preview</h2>
+    <a href="network.html">Full network →</a>
+  </div>
+  <div class="viz-panel">
+    <div class="viz-header">
+      <h3>Researcher connections via shared research topics</h3>
+      <small style="color:var(--text-muted)">Click a node to view researcher</small>
+    </div>
+    <div class="viz-body">
+      <svg id="network-svg"></svg>
+    </div>
+    <div class="network-legend">
+      <div class="legend-item">
+        <div class="legend-dot" style="background:var(--dept-sec)"></div>
+        Software Engineering &amp; Cybersecurity
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background:var(--dept-ai)"></div>
+        Applied AI &amp; Robotics
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background:#7b5ea7"></div>
+        Applied Maths / Electronics
+      </div>
+      <div class="legend-item" style="margin-left:auto; font-size:0.78rem">
+        Node size = publication count &nbsp;|&nbsp; Line thickness = shared topics
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- Shared tooltip element used by the D3 network on hover -->
+<div class="viz-tooltip" id="tooltip"></div>
+
+<!-- D3 for the network preview, Chart.js for the bar chart -->
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/network.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  App.setActiveNav();
+
+  // Load all JSON data (researchers, network, topicsCurated, departments) in parallel
+  const { researchers, network, topicsCurated, departments } = await App.init();
+
+  // Fill in the stats at the top
+  document.getElementById('stat-researchers').textContent = researchers.length;
+  document.getElementById('stat-pubs').textContent =
+    researchers.reduce((s, r) => s + r.total_publications, 0).toLocaleString() + '+';
+  document.getElementById('stat-keywords').textContent = topicsCurated.length;
+  document.getElementById('stat-connections').textContent = network.edges.length;
+  // Sum up citations across all researchers (these come from the portal preview)
+  document.getElementById('stat-citations').textContent =
+    researchers.reduce((s, r) => s + (r.total_citations || 0), 0).toLocaleString() + '+';
+
+  // Build the topic cloud - all 12 curated CS categories, font size scaled by researcher count
+  const cloud = document.getElementById('keyword-cloud');
+  cloud.innerHTML = '';
+  const maxCount = topicsCurated[0]?.count || 1;
+  topicsCurated.forEach(t => {
+    const span = document.createElement('span');
+    span.className = 'cloud-word';
+    span.textContent = t.topic;
+    // Scale font between ~0.9rem and ~2.2rem based on how many researchers are in this topic
+    const scale = 0.9 + (t.count / maxCount) * 1.3;
+    span.style.fontSize = `${scale}rem`;
+    span.style.opacity = 0.6 + (t.count / maxCount) * 0.4;
+    span.title = `${t.count} researcher${t.count !== 1 ? 's' : ''}`;
+    span.addEventListener('click', () => {
+      window.location.href = `topics.html?topic=${encodeURIComponent(t.topic)}`;
+    });
+    cloud.appendChild(span);
+  });
+
+  // Department cards - one per dept with top keywords shown as clickable tags
+  const deptContainer = document.getElementById('dept-cards');
+  departments.forEach(d => {
+    const cls = App.deptClass(d.name);
+    const card = document.createElement('div');
+    card.className = 'content-card';
+    card.style.marginTop = '0.75rem';
+    card.innerHTML = `
+      <h2 style="border-bottom-color: var(--${cls === 'dept-ai' ? 'dept-ai' : 'dept-sec'})">${d.name}</h2>
+      <p style="margin-bottom:0.75rem">
+        <strong>${d.researcher_count}</strong> researchers &nbsp;·&nbsp;
+        <strong>${d.total_publications}+</strong> publications
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:0.35rem">
+        ${d.top_keywords.slice(0, 6).map(kw =>
+          `<span class="keyword-tag" onclick="window.location.href='researchers.html?keyword=${encodeURIComponent(kw.keyword)}'">${kw.keyword}</span>`
+        ).join('')}
+      </div>`;
+    deptContainer.appendChild(card);
+  });
+
+  // Horizontal bar chart - all 12 curated CS topics by researcher count
+  new Chart(document.getElementById('topics-chart'), {
+    type: 'bar',
+    data: {
+      labels: topicsCurated.map(t => t.topic),
+      datasets: [{
+        label: 'Researchers',
+        data: topicsCurated.map(t => t.count),
+        backgroundColor: topicsCurated.map((_, i) =>
+          i % 2 === 0 ? 'rgba(0,48,130,0.75)' : 'rgba(26,111,173,0.65)'),
+        borderRadius: 5,
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { ticks: { stepSize: 2 }, grid: { display: false } },
+        y: { ticks: { font: { size: 11 } } }
+      }
+    }
+  });
+
+  // Show the first 8 researchers as a preview grid
+  const grid = document.getElementById('featured-researchers');
+  grid.innerHTML = '';
+  researchers.slice(0, 8).forEach(r => {
+    grid.appendChild(App.buildResearcherCard(r));
+  });
+
+  // Render the compact network preview using network.js
+  NetworkViz.init('#network-svg', network, { compact: true });
+
+  // Hero search bar - filters researchers by name, role, or keywords
+  const searchInput = document.getElementById('hero-search');
+  const searchResults = document.getElementById('hero-search-results');
+
+  searchInput.addEventListener('input', () => {
+    const q = searchInput.value.trim().toLowerCase();
+    // Don't bother searching until at least 2 chars typed
+    if (q.length < 2) { searchResults.classList.remove('open'); return; }
+
+    const matches = researchers.filter(r =>
+      r.name.toLowerCase().includes(q) ||
+      (r.role || '').toLowerCase().includes(q) ||
+      (r.cs_topics || []).some(t => t.toLowerCase().includes(q)) ||
+      r.fingerprint_keywords.some(kw => kw.keyword.toLowerCase().includes(q)) ||
+      r.research_interests.some(i => i.toLowerCase().includes(q))
+    ).slice(0, 8); // cap at 8 results so the dropdown doesn't get huge
+
+    searchResults.innerHTML = '';
+    if (matches.length === 0) {
+      searchResults.innerHTML = '<div style="padding:1rem;color:#888;text-align:center">No results found</div>';
+    } else {
+      matches.forEach(r => {
+        const item = document.createElement('div');
+        item.className = 'search-result-item';
+        item.appendChild(App.avatarEl(r));
+        const info = document.createElement('div');
+        info.className = 'result-info';
+        info.innerHTML = `<strong>${(r.honorific ? r.honorific + ' ' : '') + r.name}</strong><span>${r.role || r.department}</span>`;
+        item.appendChild(info);
+        item.addEventListener('click', () => {
+          window.location.href = `researcher.html?slug=${r.slug}`;
+        });
+        searchResults.appendChild(item);
+      });
+    }
+    searchResults.classList.add('open');
+  });
+
+  // Close dropdown if user clicks anywhere outside the search box
+  document.addEventListener('click', e => {
+    if (!searchInput.contains(e.target)) searchResults.classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>

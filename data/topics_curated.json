@@ -1,0 +1,1118 @@
+[
+  {
+    "topic": "Artificial Intelligence & Machine Learning",
+    "count": 36,
+    "researchers": [
+      {
+        "slug": "emeka-abakasanga",
+        "name": "Emeka Abakasanga",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "nitin-naik",
+        "name": "Nitin Naik",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "xuhan-zhang",
+        "name": "Xuhan Zhang",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "adebayo-daniel-omotola",
+        "name": "Adebayo Daniel Omotola",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "samara-mayhoub",
+        "name": "Samara Mayhoub",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer in Cyber Security"
+      },
+      {
+        "slug": "shahbaz-khan",
+        "name": "Muhammad Shahbaz Khan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "martin-adams",
+        "name": "Martin Adams",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "lucy-bastin",
+        "name": "Lucy Bastin",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "roberto-alamino",
+        "name": "Roberto Alamino",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "chloe-barnes",
+        "name": "Dr Chloe Barnes",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "ulysses-bernardet",
+        "name": "Ulysses Bernardet",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "james-borg",
+        "name": "Dr James Borg",
+        "department": "Applied AI & Robotics",
+        "role": ""
+      },
+      {
+        "slug": "damien-foster",
+        "name": "Professor Damien Foster",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "maria-chli",
+        "name": "Maria Chli",
+        "department": "Applied AI & Robotics",
+        "role": "Reader"
+      },
+      {
+        "slug": "farzaneh-farhadi",
+        "name": "Dr Farzaneh Farhadi",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "shereen-fouad",
+        "name": "Dr Shereen Fouad",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "harry-goldingay",
+        "name": "Harry Goldingay",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "hassan-aqeel-khan",
+        "name": "Dr Hassan Aqeel Khan",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "aniko-ek%C3%A1rt",
+        "name": "Aniko Ekárt",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "alina-patelli",
+        "name": "Alina Patelli",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "martin-rudorfer",
+        "name": "Dr Martin Rudorfer",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "joe-yuen",
+        "name": "Dr Joe Yuen",
+        "department": "Applied AI & Robotics",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "luis-j-manso",
+        "name": "Luis J. Manso",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "phil-weber",
+        "name": "Phil Weber",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "ziyang-wang",
+        "name": "Ziyang Wang",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer in Applied AI & Robotics"
+      },
+      {
+        "slug": "giorgio-morales",
+        "name": "Giorgio Morales",
+        "department": "Applied AI & Robotics",
+        "role": "Aston AI Fellow"
+      },
+      {
+        "slug": "ferhat-sadak",
+        "name": "Ferhat Sadak",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "alireza-rastegarpanah",
+        "name": "Alireza Rastegarpanah",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "amit-chattopadhyay",
+        "name": "Amit Chattopadhyay",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Research, Teaching & Administration"
+      },
+      {
+        "slug": "juan-neirotti",
+        "name": "Juan Neirotti",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "david-saad",
+        "name": "David Saad",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Professor"
+      },
+      {
+        "slug": "harry-flynn",
+        "name": "Dr Harry Flynn",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "laura-rebollo-neira",
+        "name": "Laura Rebollo-Neira",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "tony-clark",
+        "name": "Tony Clark",
+        "department": "Electronics & Computer Engineering",
+        "role": "Deputy Dean"
+      },
+      {
+        "slug": "dan-dai",
+        "name": "Dan Dai",
+        "department": "Electronics & Computer Engineering",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "zhengjia-xu",
+        "name": "Zhengjia Xu",
+        "department": "Electronics & Computer Engineering",
+        "role": "Lecturer in Mechatronics Engineering"
+      }
+    ]
+  },
+  {
+    "topic": "Data Science & Analytics",
+    "count": 27,
+    "researchers": [
+      {
+        "slug": "emeka-abakasanga",
+        "name": "Emeka Abakasanga",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "kaniz-fatema",
+        "name": "Dr Kaniz Fatema",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "amal-htait",
+        "name": "Dr Amal Htait",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "poonam-patil",
+        "name": "Poonam Patil",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "hai-wang",
+        "name": "Hai Wang",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "thais-christina-webber-dos-santos",
+        "name": "Dr Thais Webber",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "hongxia-wang",
+        "name": "Hongxia Wang",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "adebayo-daniel-omotola",
+        "name": "Adebayo Daniel Omotola",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "lucy-bastin",
+        "name": "Lucy Bastin",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "roberto-alamino",
+        "name": "Roberto Alamino",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "damien-foster",
+        "name": "Professor Damien Foster",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "debaleena-roy",
+        "name": "Debaleena Roy",
+        "department": "Applied AI & Robotics",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "amit-chattopadhyay",
+        "name": "Amit Chattopadhyay",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Research, Teaching & Administration"
+      },
+      {
+        "slug": "sotos-generalis",
+        "name": "Sotos Generalis",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Reader"
+      },
+      {
+        "slug": "paul-griffiths",
+        "name": "Dr Paul Griffiths",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Reader"
+      },
+      {
+        "slug": "thomas-harvey-ball",
+        "name": "Thomas Harvey-Ball",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Teaching Fellow"
+      },
+      {
+        "slug": "jason-laurie",
+        "name": "Jason Laurie",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "juan-neirotti",
+        "name": "Juan Neirotti",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "dmitry-nerukh",
+        "name": "Dmitry Nerukh",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "david-saad",
+        "name": "David Saad",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Professor"
+      },
+      {
+        "slug": "philip-trevelyan",
+        "name": "Dr Philip Trevelyan",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "dongdong-xu",
+        "name": "Dr Dongdong Xu",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Postdoctoral Research Associate"
+      },
+      {
+        "slug": "igor-yurkevich",
+        "name": "Igor Yurkevich",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Associate Professor"
+      },
+      {
+        "slug": "harry-flynn",
+        "name": "Dr Harry Flynn",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "laura-rebollo-neira",
+        "name": "Laura Rebollo-Neira",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "richard-martin",
+        "name": "Richard Martin",
+        "department": "Electronics & Computer Engineering",
+        "role": "Professor"
+      },
+      {
+        "slug": "yaroslav-prylepskiy",
+        "name": "Yaroslav Prylepskiy",
+        "department": "Electronics & Computer Engineering",
+        "role": "Senior Research Fellow"
+      }
+    ]
+  },
+  {
+    "topic": "Computer Networks & Communications",
+    "count": 26,
+    "researchers": [
+      {
+        "slug": "jose-m-alcaraz-calero",
+        "name": "Jose M Alcaraz Calero",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Professor"
+      },
+      {
+        "slug": "emeka-abakasanga",
+        "name": "Emeka Abakasanga",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "paul-grace",
+        "name": "Paul Grace",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "md-shoyaib-hossain",
+        "name": "Md Shoyaib Hossain",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "hongxia-wang",
+        "name": "Hongxia Wang",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "sourav-saha",
+        "name": "Sourav Saha",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "nestor-leal-lopez",
+        "name": "Nestor Leal Lopez",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "jahid-ali",
+        "name": "Jahid Ali",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "samara-mayhoub",
+        "name": "Samara Mayhoub",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer in Cyber Security"
+      },
+      {
+        "slug": "keith-blow",
+        "name": "Keith Blow",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "andrew-cross",
+        "name": "Dr Andrew Cross",
+        "department": "Electronics & Computer Engineering",
+        "role": "Reader"
+      },
+      {
+        "slug": "nick-doran",
+        "name": "Nick Doran",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "v-v-dvoyrin",
+        "name": "Dr V. V. Dvoyrin",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "andrew-ellis",
+        "name": "Andrew Ellis",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "wladek-forysiak",
+        "name": "Wladek Forysiak",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "vladimir-gordienko",
+        "name": "Vladimir Gordienko",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "hani-kbashi",
+        "name": "Hani Kbashi",
+        "department": "Electronics & Computer Engineering",
+        "role": "Research Associate"
+      },
+      {
+        "slug": "petro-lutsyk",
+        "name": "Petro Lutsyk",
+        "department": "Electronics & Computer Engineering",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "richard-martin",
+        "name": "Richard Martin",
+        "department": "Electronics & Computer Engineering",
+        "role": "Professor"
+      },
+      {
+        "slug": "richard-nock",
+        "name": "Richard Nock",
+        "department": "Electronics & Computer Engineering",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "ian-phillips",
+        "name": "Ian Phillips",
+        "department": "Electronics & Computer Engineering",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "yaroslav-prylepskiy",
+        "name": "Yaroslav Prylepskiy",
+        "department": "Electronics & Computer Engineering",
+        "role": "Senior Research Fellow"
+      },
+      {
+        "slug": "alex-rozhin",
+        "name": "Alex Rozhin",
+        "department": "Electronics & Computer Engineering",
+        "role": "Reader"
+      },
+      {
+        "slug": "xuewen-shu",
+        "name": "Xuewen Shu",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "sergei-turitsyn",
+        "name": "Sergei Turitsyn",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "david-webb",
+        "name": "David Webb",
+        "department": "Electronics & Computer Engineering",
+        "role": "Professorial Research Fellow"
+      }
+    ]
+  },
+  {
+    "topic": "Software Engineering",
+    "count": 19,
+    "researchers": [
+      {
+        "slug": "dan-abudu",
+        "name": "Dan Abudu",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Teaching Assistant"
+      },
+      {
+        "slug": "john-blake",
+        "name": "John Blake",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "ricardo-melo-czekster",
+        "name": "Ricardo Melo Czekster",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "paul-grace",
+        "name": "Paul Grace",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "robert-harrison",
+        "name": "Robert Harrison",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "hai-wang",
+        "name": "Hai Wang",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "richard-lee",
+        "name": "Richard Lee",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "dr-roy-benson",
+        "name": "Dr Roy Benson",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "abinaya-sowriraghavan",
+        "name": "Abinaya Sowriraghavan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "diego-souza",
+        "name": "Diego Souza",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "andrew-mcmullan",
+        "name": "Professor Andrew McMullan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Professor"
+      },
+      {
+        "slug": "thomas-harvey-ball",
+        "name": "Thomas Harvey-Ball",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Teaching Fellow"
+      },
+      {
+        "slug": "gareth-woods",
+        "name": "Dr Gareth Woods",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Teaching Fellow"
+      },
+      {
+        "slug": "tony-clark",
+        "name": "Tony Clark",
+        "department": "Electronics & Computer Engineering",
+        "role": "Deputy Dean"
+      },
+      {
+        "slug": "alison-hodge",
+        "name": "Alison Hodge, MBE",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "lee-jenkins",
+        "name": "Lee Jenkins",
+        "department": "Electronics & Computer Engineering",
+        "role": "Senior Teaching Fellow"
+      },
+      {
+        "slug": "hilary-price",
+        "name": "Hilary Price",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      },
+      {
+        "slug": "thomas-thatapudi",
+        "name": "Thomas Thatapudi",
+        "department": "Electronics & Computer Engineering",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "maurizio-catucci",
+        "name": "Maurizio Catucci",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "topic": "Cybersecurity & Privacy",
+    "count": 17,
+    "researchers": [
+      {
+        "slug": "jose-m-alcaraz-calero",
+        "name": "Jose M Alcaraz Calero",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Professor"
+      },
+      {
+        "slug": "ricardo-melo-czekster",
+        "name": "Ricardo Melo Czekster",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "kaniz-fatema",
+        "name": "Dr Kaniz Fatema",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "md-shoyaib-hossain",
+        "name": "Md Shoyaib Hossain",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "vitor-jesus",
+        "name": "Dr Vitor Jesus",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "stuart-kerrigan",
+        "name": "Stuart Kerrigan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "nitin-naik",
+        "name": "Nitin Naik",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "kartik-padalkar",
+        "name": "Kartik Padalkar",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "poonam-patil",
+        "name": "Poonam Patil",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "fatemeh-raji",
+        "name": "Fatemeh Raji",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "thais-christina-webber-dos-santos",
+        "name": "Dr Thais Webber",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "sourav-saha",
+        "name": "Sourav Saha",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "diego-souza",
+        "name": "Diego Souza",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "jahid-ali",
+        "name": "Jahid Ali",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "shahbaz-khan",
+        "name": "Muhammad Shahbaz Khan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "richard-nock",
+        "name": "Richard Nock",
+        "department": "Electronics & Computer Engineering",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "maurizio-catucci",
+        "name": "Maurizio Catucci",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "topic": "Human-Computer Interaction",
+    "count": 12,
+    "researchers": [
+      {
+        "slug": "lilit-hakobyan",
+        "name": "Lilit Hakobyan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "robert-harrison",
+        "name": "Robert Harrison",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "sylvia-wong",
+        "name": "Sylvia Wong",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Associate Dean"
+      },
+      {
+        "slug": "richard-lee",
+        "name": "Richard Lee",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "dr-roy-benson",
+        "name": "Dr Roy Benson",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "abinaya-sowriraghavan",
+        "name": "Abinaya Sowriraghavan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "ulysses-bernardet",
+        "name": "Ulysses Bernardet",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "zhuangzhuang-dai",
+        "name": "Dr Zhuangzhuang Dai",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "joe-yuen",
+        "name": "Dr Joe Yuen",
+        "department": "Applied AI & Robotics",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "rachel-dodd",
+        "name": "Rachel Dodd",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "gareth-woods",
+        "name": "Dr Gareth Woods",
+        "department": "Applied Mathematics & Data Science",
+        "role": "Senior Teaching Fellow"
+      },
+      {
+        "slug": "alison-hodge",
+        "name": "Alison Hodge, MBE",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "topic": "Robotics & Autonomous Systems",
+    "count": 8,
+    "researchers": [
+      {
+        "slug": "martin-adams",
+        "name": "Martin Adams",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "maria-chli",
+        "name": "Maria Chli",
+        "department": "Applied AI & Robotics",
+        "role": "Reader"
+      },
+      {
+        "slug": "zhuangzhuang-dai",
+        "name": "Dr Zhuangzhuang Dai",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "alexandros-giagkos",
+        "name": "Alexandros Giagkos",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "martin-rudorfer",
+        "name": "Dr Martin Rudorfer",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "luis-j-manso",
+        "name": "Luis J. Manso",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "alireza-rastegarpanah",
+        "name": "Alireza Rastegarpanah",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "zhengjia-xu",
+        "name": "Zhengjia Xu",
+        "department": "Electronics & Computer Engineering",
+        "role": "Lecturer in Mechatronics Engineering"
+      }
+    ]
+  },
+  {
+    "topic": "Natural Language Processing",
+    "count": 7,
+    "researchers": [
+      {
+        "slug": "john-blake",
+        "name": "John Blake",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "amal-htait",
+        "name": "Dr Amal Htait",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "sylvia-wong",
+        "name": "Sylvia Wong",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Associate Dean"
+      },
+      {
+        "slug": "xuhan-zhang",
+        "name": "Xuhan Zhang",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "debaleena-roy",
+        "name": "Debaleena Roy",
+        "department": "Applied AI & Robotics",
+        "role": "Teaching Fellow"
+      },
+      {
+        "slug": "phil-weber",
+        "name": "Phil Weber",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "geoffrey-stewart-morrison",
+        "name": "Geoffrey Stewart Morrison, BSc MTS MA PhD FCSFS SFHEA",
+        "department": "Electronics & Computer Engineering",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "topic": "Computer Vision & Image Processing",
+    "count": 7,
+    "researchers": [
+      {
+        "slug": "shahbaz-khan",
+        "name": "Muhammad Shahbaz Khan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "shereen-fouad",
+        "name": "Dr Shereen Fouad",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "hassan-aqeel-khan",
+        "name": "Dr Hassan Aqeel Khan",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "ziyang-wang",
+        "name": "Ziyang Wang",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer in Applied AI & Robotics"
+      },
+      {
+        "slug": "giorgio-morales",
+        "name": "Giorgio Morales",
+        "department": "Applied AI & Robotics",
+        "role": "Aston AI Fellow"
+      },
+      {
+        "slug": "ferhat-sadak",
+        "name": "Ferhat Sadak",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "dan-dai",
+        "name": "Dan Dai",
+        "department": "Electronics & Computer Engineering",
+        "role": "Lecturer"
+      }
+    ]
+  },
+  {
+    "topic": "Distributed Systems & Cloud Computing",
+    "count": 6,
+    "researchers": [
+      {
+        "slug": "jose-m-alcaraz-calero",
+        "name": "Jose M Alcaraz Calero",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Professor"
+      },
+      {
+        "slug": "kaniz-fatema",
+        "name": "Dr Kaniz Fatema",
+        "department": "Software Engineering & Cybersecurity",
+        "role": ""
+      },
+      {
+        "slug": "paul-grace",
+        "name": "Paul Grace",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "andrew-mcmullan",
+        "name": "Professor Andrew McMullan",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Professor"
+      },
+      {
+        "slug": "farzaneh-farhadi",
+        "name": "Dr Farzaneh Farhadi",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "andrew-cross",
+        "name": "Dr Andrew Cross",
+        "department": "Electronics & Computer Engineering",
+        "role": "Reader"
+      }
+    ]
+  },
+  {
+    "topic": "Evolutionary Computing & Optimisation",
+    "count": 6,
+    "researchers": [
+      {
+        "slug": "chloe-barnes",
+        "name": "Dr Chloe Barnes",
+        "department": "Applied AI & Robotics",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "james-borg",
+        "name": "Dr James Borg",
+        "department": "Applied AI & Robotics",
+        "role": ""
+      },
+      {
+        "slug": "harry-goldingay",
+        "name": "Harry Goldingay",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "aniko-ek%C3%A1rt",
+        "name": "Aniko Ekárt",
+        "department": "Applied AI & Robotics",
+        "role": "Professor"
+      },
+      {
+        "slug": "alina-patelli",
+        "name": "Alina Patelli",
+        "department": "Applied AI & Robotics",
+        "role": "Senior Lecturer"
+      },
+      {
+        "slug": "elizabeth-wanner",
+        "name": "Elizabeth Wanner",
+        "department": "Applied AI & Robotics",
+        "role": "Reader"
+      }
+    ]
+  },
+  {
+    "topic": "Blockchain & Decentralised Systems",
+    "count": 3,
+    "researchers": [
+      {
+        "slug": "vitor-jesus",
+        "name": "Dr Vitor Jesus",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "fatemeh-raji",
+        "name": "Fatemeh Raji",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      },
+      {
+        "slug": "sourav-saha",
+        "name": "Sourav Saha",
+        "department": "Software Engineering & Cybersecurity",
+        "role": "Lecturer"
+      }
+    ]
+  }
+]

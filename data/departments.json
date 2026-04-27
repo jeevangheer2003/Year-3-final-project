@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Software Engineering & Cybersecurity",
+    "researcher_count": 33,
+    "total_publications": 103,
+    "top_keywords": [
+      {
+        "keyword": "Internet-Of-Things",
+        "count": 6
+      },
+      {
+        "keyword": "Blockchain",
+        "count": 3
+      },
+      {
+        "keyword": "Artificial Intelligence",
+        "count": 2
+      },
+      {
+        "keyword": "Kronecker",
+        "count": 2
+      },
+      {
+        "keyword": "Cyber Physical Systems",
+        "count": 2
+      },
+      {
+        "keyword": "Cybersecurity",
+        "count": 2
+      },
+      {
+        "keyword": "Personal Data",
+        "count": 2
+      },
+      {
+        "keyword": "Internet of Things",
+        "count": 2
+      },
+      {
+        "keyword": "Case Study",
+        "count": 2
+      },
+      {
+        "keyword": "Engineering Education",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "name": "Applied AI & Robotics",
+    "researcher_count": 27,
+    "total_publications": 120,
+    "top_keywords": [
+      {
+        "keyword": "Artificial Intelligence",
+        "count": 7
+      },
+      {
+        "keyword": "Deep Learning Method",
+        "count": 5
+      },
+      {
+        "keyword": "multi agent",
+        "count": 3
+      },
+      {
+        "keyword": "Genetic Algorithm",
+        "count": 3
+      },
+      {
+        "keyword": "Robot",
+        "count": 3
+      },
+      {
+        "keyword": "Particle Swarm Optimization",
+        "count": 2
+      },
+      {
+        "keyword": "Point Cloud",
+        "count": 2
+      },
+      {
+        "keyword": "Web Service",
+        "count": 2
+      },
+      {
+        "keyword": "Evolutionary",
+        "count": 2
+      },
+      {
+        "keyword": "Electric Vehicle Charging",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "name": "Applied Mathematics & Data Science",
+    "researcher_count": 14,
+    "total_publications": 55,
+    "top_keywords": [
+      {
+        "keyword": "Vortex",
+        "count": 2
+      },
+      {
+        "keyword": "Boundary Layer",
+        "count": 2
+      },
+      {
+        "keyword": "Statistical Mechanics",
+        "count": 2
+      },
+      {
+        "keyword": "Message Passing",
+        "count": 2
+      },
+      {
+        "keyword": "Kardar-Parisi-Zhang Equation",
+        "count": 1
+      },
+      {
+        "keyword": "Nonequilibrium",
+        "count": 1
+      },
+      {
+        "keyword": "Kinetic Model",
+        "count": 1
+      },
+      {
+        "keyword": "Diffusivity Model",
+        "count": 1
+      },
+      {
+        "keyword": "Double Diffusivity",
+        "count": 1
+      },
+      {
+        "keyword": "Supply Chain Network",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "Electronics & Computer Engineering",
+    "researcher_count": 26,
+    "total_publications": 115,
+    "top_keywords": [
+      {
+        "keyword": "Solitary Wave",
+        "count": 5
+      },
+      {
+        "keyword": "Amplifier",
+        "count": 5
+      },
+      {
+        "keyword": "Fiber Optics",
+        "count": 4
+      },
+      {
+        "keyword": "Fiber Laser",
+        "count": 4
+      },
+      {
+        "keyword": "Mode-locking",
+        "count": 4
+      },
+      {
+        "keyword": "Mode-locked Lasers",
+        "count": 3
+      },
+      {
+        "keyword": "All-optical",
+        "count": 2
+      },
+      {
+        "keyword": "Dispersion Management",
+        "count": 2
+      },
+      {
+        "keyword": "Fiber Optical Parametric Amplifier",
+        "count": 2
+      },
+      {
+        "keyword": "Glass Fiber",
+        "count": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collaboration Network — Aston CS Research Explorer</title>
+  <meta name="description" content="Interactive force-directed network showing how Aston CS researchers are connected through shared research topics." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23003082'/><text x='16' y='22' text-anchor='middle' font-family='Arial' font-size='18' font-weight='bold' fill='white'>A</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* The SVG fills the viz-body panel and allows drag/grab interaction */
+    #network-svg { height: 640px; cursor: grab; }
+    #network-svg:active { cursor: grabbing; }
+
+    /* Controls toolbar above the graph */
+    .controls-bar {
+      display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;
+      padding: 0.75rem 1.25rem; background: var(--bg); border-bottom: 1px solid var(--border);
+    }
+    .controls-bar label { font-size: 0.82rem; font-weight: 600; color: var(--text-muted); }
+    .controls-bar input[type=range] { width: 120px; }
+
+    #highlight-input {
+      padding: 0.35rem 0.75rem; border: 1.5px solid var(--border);
+      border-radius: 50px; font-size: 0.85rem; outline: none; width: 200px;
+    }
+    #highlight-input:focus { border-color: var(--aston-navy); }
+
+    /* Small pill-style buttons in the controls bar */
+    .btn-sm {
+      padding: 0.35rem 0.85rem; border: 1.5px solid var(--border);
+      border-radius: 50px; font-size: 0.82rem; background: var(--card-bg);
+      cursor: pointer; transition: all 0.2s;
+    }
+    .btn-sm:hover { border-color: var(--aston-navy); color: var(--aston-navy); }
+
+    /* Info strip below the graph - shows edge details on hover -->*/
+    #edge-info {
+      padding: 0.75rem 1.5rem; font-size: 0.82rem;
+      color: var(--text-muted); border-top: 1px solid var(--border);
+      min-height: 36px;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">
+    <div class="brand-icon">A</div>
+    CS Research Explorer
+  </a>
+  <button class="nav-hamburger" aria-label="Toggle navigation">&#9776;</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="researchers.html">Researchers</a></li>
+    <li><a href="network.html">Network</a></li>
+    <li><a href="map.html">Global Map</a></li>
+    <li><a href="topics.html">Topics</a></li>
+  </ul>
+</nav>
+
+<section class="page-hero">
+  <h1>Collaboration Network</h1>
+  <p>Connections between researchers based on shared research topics. Drag nodes, scroll to zoom.</p>
+</section>
+
+<main class="main-content">
+
+  <!-- Network stats - filled from the JSON data -->
+  <div class="stats-grid" style="margin-bottom:1.5rem">
+    <div class="stat-card">
+      <div class="stat-value" id="stat-nodes">—</div>
+      <div class="stat-label">Researchers</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-edges">—</div>
+      <div class="stat-label">Connections</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-avg">—</div>
+      <div class="stat-label">Avg. connections per researcher</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-max">—</div>
+      <div class="stat-label">Most connected researcher</div>
+    </div>
+  </div>
+
+  <div class="viz-panel">
+
+    <!-- Controls: search highlight, min-weight filter, freeze/reset buttons -->
+    <div class="controls-bar">
+      <label>Search:</label>
+      <input type="text" id="highlight-input" placeholder="Highlight researcher or topic…" />
+      <label style="margin-left:0.5rem">Min. shared topics:</label>
+      <!-- Slider to filter out weak connections (e.g. only show edges with 2+ shared topics) -->
+      <input type="range" id="min-weight" min="1" max="2" value="2" />
+      <span id="min-weight-val" style="font-size:0.82rem;min-width:1rem">2</span>
+      <button class="btn-sm" id="btn-reset">Reset view</button>
+      <div style="margin-left:auto;display:flex;gap:0.5rem">
+        <!-- Freeze stops the physics simulation and pins nodes in place -->
+        <button class="btn-sm" id="btn-freeze">Freeze layout</button>
+      </div>
+    </div>
+
+    <div class="viz-body">
+      <svg id="network-svg"></svg>
+    </div>
+
+    <!-- This updates when hovering over an edge to show which topics are shared -->
+    <div id="edge-info">Click a node to see researcher details &nbsp;·&nbsp; Hover an edge to see shared topics</div>
+
+    <div class="network-legend">
+      <div class="legend-item">
+        <div class="legend-dot" style="background:#1a6fad"></div>
+        Software Engineering &amp; Cybersecurity
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background:#2e8b57"></div>
+        Applied AI &amp; Robotics
+      </div>
+      <div class="legend-item">
+        <div class="legend-dot" style="background:#7b5ea7"></div>
+        Applied Maths &amp; Electronics
+      </div>
+      <div class="legend-item" style="margin-left:auto;font-size:0.78rem">
+        Node size = publication count &nbsp;|&nbsp; Line thickness = shared topics
+      </div>
+    </div>
+  </div>
+
+  <!-- The most connected researchers shown as cards at the bottom -->
+  <div class="section-header">
+    <h2>Most Connected Researchers</h2>
+  </div>
+  <div class="researchers-grid" id="top-connected" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))"></div>
+
+</main>
+
+<!-- Tooltip div - positioned via JS on mousemove -->
+<div class="viz-tooltip" id="tooltip"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/network.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  App.setActiveNav();
+  const { researchers, network } = await App.init();
+
+  // Fill the stats cards at the top
+  document.getElementById('stat-nodes').textContent = network.nodes.length;
+  document.getElementById('stat-edges').textContent = network.edges.length;
+  // Average connections = total edge endpoints / node count
+  const avg = (network.edges.length * 2 / network.nodes.length).toFixed(1);
+  document.getElementById('stat-avg').textContent = avg;
+
+  // Count how many edges each node has (degree), find the highest
+  const degreeStats = {};
+  network.nodes.forEach(n => degreeStats[n.id] = 0);
+  network.edges.forEach(e => { degreeStats[e.source] = (degreeStats[e.source]||0)+1; degreeStats[e.target] = (degreeStats[e.target]||0)+1; });
+  const maxNode = network.nodes.reduce((a,b) => degreeStats[a.id] > degreeStats[b.id] ? a : b);
+  // Just show the surname to keep the stat card tidy
+  document.getElementById('stat-max').textContent = maxNode.name.split(' ').slice(-1)[0];
+
+  // Set up the SVG canvas dimensions
+  const container = document.getElementById('network-svg');
+  const w = container.clientWidth || 900;
+  const h = 640;
+  container.setAttribute('viewBox', `0 0 ${w} ${h}`);
+
+  // Colour by department: green = AI/Robotics, purple = Maths/Electronics, blue = Software Eng
+  const deptColor = d => d.department.includes('AI') || d.department.includes('Robotic')
+    ? '#2e8b57'
+    : d.department.includes('Mathematics') || d.department.includes('Electronics')
+    ? '#7b5ea7' : '#1a6fad';
+  const maxPubs = d3.max(network.nodes, d => d.pub_count) || 1;
+  // Node radius scales with publication count
+  const radius = d => 8 + (d.pub_count / maxPubs) * 18;
+  const maxWeight = d3.max(network.edges, e => e.weight) || 1;
+
+  const svg = d3.select('#network-svg');
+  const g = svg.append('g'); // container group for zoom/pan transform
+
+  let currentMinWeight = 2;
+  let frozen = false; // tracks whether the layout is frozen
+
+  // Rebuild the whole visualisation when the weight filter changes
+  function buildViz(minWeight) {
+    g.selectAll('*').remove();
+
+    // Filter out edges below the minimum shared-topic threshold
+    const filteredEdges = network.edges.filter(e => e.weight >= minWeight);
+    // Only include nodes that have at least one visible edge
+    const connectedIds = new Set();
+    filteredEdges.forEach(e => { connectedIds.add(e.source); connectedIds.add(e.target); });
+    const filteredNodes = network.nodes.filter(n => connectedIds.has(n.id));
+
+    const nodeById = new Map(filteredNodes.map(n => [n.id, n]));
+    const links = filteredEdges.map(e => ({
+      ...e,
+      source: e.source,
+      target: e.target
+    })).filter(e => nodeById.has(e.source) && nodeById.has(e.target));
+
+    // D3 force simulation - link distance shorter when more topics shared
+    const sim = d3.forceSimulation(filteredNodes)
+      .force('link', d3.forceLink(links).id(d => d.id).distance(d => 120 - d.weight * 8))
+      .force('charge', d3.forceManyBody().strength(-180))
+      .force('center', d3.forceCenter(w / 2, h / 2))
+      .force('collide', d3.forceCollide(d => radius(d) + 6));
+
+    // Draw edges first so they appear behind nodes
+    const linkEls = g.append('g').selectAll('line')
+      .data(links).join('line')
+      .attr('class', 'network-link')
+      .attr('stroke-width', d => 0.8 + (d.weight / maxWeight) * 3.5)
+      .style('cursor', 'pointer')
+      .on('mouseover', (event, d) => {
+        // Show which topics are shared on the edge info strip below the graph
+        const info = document.getElementById('edge-info');
+        info.innerHTML = `<strong>${d.source.name || d.source}</strong> ↔ <strong>${d.target.name || d.target}</strong> — Shared topics: <em>${d.shared_keywords.join(', ')}</em>`;
+      })
+      .on('mouseout', () => {
+        document.getElementById('edge-info').textContent = 'Click a node to see researcher details · Hover an edge to see shared topics';
+      });
+
+    // Draw nodes as draggable groups (circle + label)
+    const nodeEls = g.append('g').selectAll('g')
+      .data(filteredNodes).join('g')
+      .attr('class', 'network-node')
+      .call(d3.drag()
+        // Only restart simulation on drag if not frozen
+        .on('start', (ev, d) => { if (!frozen && !ev.active) sim.alphaTarget(0.3).restart(); d.fx=d.x; d.fy=d.y; })
+        .on('drag',  (ev, d) => { d.fx=ev.x; d.fy=ev.y; })
+        // Release pin after drag ends (unless frozen)
+        .on('end',   (ev, d) => { if (!frozen && !ev.active) sim.alphaTarget(0); if (!frozen) { d.fx=null; d.fy=null; } }));
+
+    nodeEls.append('circle')
+      .attr('r', d => radius(d))
+      .attr('fill', d => deptColor(d))
+      .attr('stroke', '#fff')
+      .attr('stroke-width', 2);
+
+    // Show surname as a label under each node
+    nodeEls.append('text')
+      .attr('dy', d => radius(d) + 13)
+      .attr('text-anchor', 'middle')
+      .style('font-size', '10px')
+      .style('pointer-events', 'none')
+      .style('fill', '#333')
+      .text(d => d.name.split(' ').slice(-1)[0]);
+
+    const tooltip = document.getElementById('tooltip');
+
+    nodeEls
+      .on('mouseover', (event, d) => {
+        // Dim all nodes except this one and its direct neighbours
+        const connected = new Set();
+        links.forEach(l => {
+          if (l.source.id === d.id) connected.add(l.target.id);
+          if (l.target.id === d.id) connected.add(l.source.id);
+        });
+        nodeEls.classed('dimmed', n => n.id !== d.id && !connected.has(n.id));
+        nodeEls.filter(n => n.id === d.id).classed('highlighted', true);
+        linkEls.classed('dimmed', l => l.source.id !== d.id && l.target.id !== d.id);
+
+        tooltip.style.display = 'block';
+        tooltip.innerHTML = `<strong>${d.honorific ? d.honorific + ' ' : ''}${d.name}</strong><br>${d.role || d.department}<br><span style="opacity:0.75">${d.pub_count} pubs · ${connected.size} connections</span><br><span style="opacity:0.65">${d.keywords.slice(0,3).join(', ')}</span>`;
+      })
+      .on('mousemove', ev => {
+        tooltip.style.left = (ev.clientX + 14) + 'px';
+        tooltip.style.top  = (ev.clientY - 10) + 'px';
+      })
+      .on('mouseout', () => {
+        nodeEls.classed('dimmed', false).classed('highlighted', false);
+        linkEls.classed('dimmed', false);
+        tooltip.style.display = 'none';
+      })
+      .on('click', (ev, d) => { window.location.href = `researcher.html?slug=${d.id}`; });
+
+    // Each tick updates the positions of all elements
+    sim.on('tick', () => {
+      linkEls
+        .attr('x1', d => d.source.x).attr('y1', d => d.source.y)
+        .attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+      // Clamp nodes within the SVG bounds so they don't drift off screen
+      nodeEls.attr('transform', d =>
+        `translate(${Math.max(radius(d), Math.min(w-radius(d), d.x))},${Math.max(radius(d), Math.min(h-radius(d), d.y))})`);
+    });
+
+    return { sim, nodeEls, linkEls };
+  }
+
+  let viz = buildViz(2);
+
+  // Zoom and pan on the whole SVG
+  const zoom = d3.zoom().scaleExtent([0.2, 5])
+    .on('zoom', ev => g.attr('transform', ev.transform));
+  svg.call(zoom);
+
+  // Min-weight slider - rebuild the graph when changed
+  const minWeightSlider = document.getElementById('min-weight');
+  const minWeightVal = document.getElementById('min-weight-val');
+  minWeightSlider.addEventListener('input', () => {
+    currentMinWeight = +minWeightSlider.value;
+    minWeightVal.textContent = currentMinWeight;
+    viz = buildViz(currentMinWeight);
+  });
+
+  // Reset view back to default zoom/pan
+  document.getElementById('btn-reset').addEventListener('click', () => {
+    svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
+  });
+
+  // Freeze: stop the simulation and pin all nodes so nothing moves
+  document.getElementById('btn-freeze').addEventListener('click', function() {
+    frozen = !frozen;
+    this.textContent = frozen ? 'Unfreeze layout' : 'Freeze layout';
+    if (frozen) {
+      viz.sim.stop();
+      // Pin every node at its current position so nothing can move
+      network.nodes.forEach(n => { n.fx = n.x; n.fy = n.y; });
+    } else {
+      // Release all pinned positions and let physics resume
+      network.nodes.forEach(n => { n.fx = null; n.fy = null; });
+      viz.sim.alpha(0.3).restart();
+    }
+  });
+
+  // Highlight search - dims non-matching nodes
+  document.getElementById('highlight-input').addEventListener('input', function() {
+    const q = this.value.toLowerCase();
+    if (!q) {
+      g.selectAll('.network-node').classed('dimmed highlighted', false);
+      g.selectAll('.network-link').classed('dimmed', false);
+      return;
+    }
+    g.selectAll('.network-node').classed('highlighted', d =>
+      d.name.toLowerCase().includes(q) || d.keywords.some(k => k.toLowerCase().includes(q)));
+    g.selectAll('.network-node').classed('dimmed', d =>
+      !d.name.toLowerCase().includes(q) && !d.keywords.some(k => k.toLowerCase().includes(q)));
+  });
+
+  // Sort by degree and show top 6 most-connected researchers as cards
+  const topNodes = [...network.nodes].sort((a,b) => degreeStats[b.id] - degreeStats[a.id]).slice(0, 6);
+  const topGrid = document.getElementById('top-connected');
+  topNodes.forEach(n => {
+    const r = App.getResearcher(n.id);
+    if (r) topGrid.appendChild(App.buildResearcherCard(r));
+  });
+});
+</script>
+</body>
+</html>

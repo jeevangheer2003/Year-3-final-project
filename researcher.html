@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Title gets replaced by JS once we know which researcher this is -->
+  <title>Researcher — Aston CS Research Explorer</title>
+  <meta name="description" content="Individual researcher profile showing publications, citation impact, research interests, and collaborations." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23003082'/><text x='16' y='22' text-anchor='middle' font-family='Arial' font-size='18' font-weight='bold' fill='white'>A</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">
+    <div class="brand-icon">A</div>
+    CS Research Explorer
+  </a>
+  <button class="nav-hamburger" aria-label="Toggle navigation">&#9776;</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="researchers.html">Researchers</a></li>
+    <li><a href="network.html">Network</a></li>
+    <li><a href="map.html">Global Map</a></li>
+    <li><a href="topics.html">Topics</a></li>
+  </ul>
+</nav>
+
+<!-- Hero section - content injected dynamically once we know who this page is for -->
+<section class="page-hero" id="profile-hero">
+  <a class="back-btn" href="researchers.html">&#8592; All Researchers</a>
+  <div id="profile-hero-content">
+    <div class="loading"><div class="loading-spinner"></div></div>
+  </div>
+</section>
+
+<main class="main-content">
+
+  <!-- Profile header: photo + name + role + external links. Hidden until data loads -->
+  <div class="profile-header" id="profile-header" style="display:none">
+    <div id="profile-photo-slot"></div>
+    <div class="profile-info">
+      <div class="profile-honorific" id="profile-honorific"></div>
+      <h1 id="profile-name"></h1>
+      <div class="profile-role" id="profile-role"></div>
+      <span class="profile-dept-badge" id="profile-dept"></span>
+      <!-- Aston profile, ORCID, Scopus, email links go here -->
+      <div class="profile-links" id="profile-links"></div>
+    </div>
+  </div>
+
+  <!-- Tab bar: Overview / Publications / Connections. Hidden until data loads -->
+  <div class="tabs" id="profile-tabs" style="margin-top:1.5rem; display:none">
+    <button class="tab-btn active" data-tab="overview">Overview</button>
+    <button class="tab-btn" data-tab="publications">Publications</button>
+    <button class="tab-btn" data-tab="connections">Connections</button>
+  </div>
+
+  <!-- Tab: Overview - biography, research interests, fingerprint, impact, pub chart -->
+  <div class="tab-panel active" id="tab-overview">
+
+    <div class="two-col">
+
+      <div>
+        <!-- Biography: only shown if the scraper found bio text on the profile page -->
+        <div class="content-card" id="card-bio" style="display:none">
+          <h2>Biography</h2>
+          <p id="bio-text"></p>
+        </div>
+
+        <!-- Research interests list: hidden if none were scraped -->
+        <div class="content-card" id="card-interests" style="display:none">
+          <h2>Research Interests</h2>
+          <ul class="interest-list" id="interests-list"></ul>
+        </div>
+      </div>
+
+      <div>
+        <!-- Curated CS topic categories for this researcher -->
+        <div class="content-card" id="card-cs-topics" style="display:none">
+          <h2>CS Research Topics</h2>
+          <div id="cs-topics-container" style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.5rem"></div>
+        </div>
+
+        <!-- Industry and partner links -->
+        <div class="content-card" id="card-industry" style="display:none">
+          <h2>Industry &amp; Partner Links</h2>
+          <ul id="industry-list" style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.88rem"></ul>
+        </div>
+
+        <!-- Fingerprint word cloud - keywords from Elsevier fingerprint engine, sized by relevance -->
+        <div class="content-card" id="card-keywords">
+          <h2>Research Fingerprint</h2>
+          <div id="fingerprint-container" style="line-height:2.5">
+            <div class="loading"><div class="loading-spinner"></div></div>
+          </div>
+        </div>
+
+        <!-- Citation impact card: only shown if researcher has at least one citation -->
+        <div class="content-card" id="card-impact" style="display:none">
+          <h2>Citation Impact</h2>
+          <div id="impact-stats" class="impact-stats-grid"></div>
+          <p style="font-size:0.75rem;color:var(--text-muted);margin-top:0.75rem">
+            Based on citations visible on the Aston Research Portal (recent publications sample). Source: Scopus / SciVal.
+          </p>
+        </div>
+
+        <!-- Bar chart of publications per year - only shown if pubs have year data -->
+        <div class="content-card" id="card-pub-chart" style="display:none">
+          <h2>Publications by Year</h2>
+          <div class="chart-container" style="height:200px">
+            <canvas id="pub-year-chart"></canvas>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Tab: Publications - list of scraped pubs with citation badges -->
+  <div class="tab-panel" id="tab-publications">
+    <div class="content-card">
+      <h2>Recent Publications <span id="pub-total-badge" style="font-size:0.85rem;color:var(--text-muted);font-weight:400"></span></h2>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:1rem">
+        Showing publications loaded from the Aston research portal preview.
+        <!-- This link points to the full /publications/ subpage on the Aston portal -->
+        <a id="pure-link" href="#" target="_blank" rel="noopener">View full publication list on Aston Research Explorer ↗</a>
+      </p>
+      <ul class="pub-list" id="pub-list"></ul>
+    </div>
+  </div>
+
+  <!-- Tab: Connections - other researchers sharing keywords with this person -->
+  <div class="tab-panel" id="tab-connections">
+    <div class="content-card">
+      <h2>Researcher Connections</h2>
+      <p style="color:var(--text-muted);margin-bottom:1.25rem;font-size:0.875rem">
+        Other Aston CS researchers who share research topics with this person.
+      </p>
+      <div id="connections-list" class="researchers-grid"></div>
+    </div>
+  </div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  App.setActiveNav();
+
+  // Read the slug from the URL e.g. researcher.html?slug=lucy-bastin
+  const slug = App.getParam('slug');
+  if (!slug) {
+    document.getElementById('profile-hero-content').innerHTML =
+      '<h2>No researcher specified</h2><p><a href="researchers.html" style="color:#fff">← Back to all researchers</a></p>';
+    return;
+  }
+
+  const { researchers, network } = await App.init();
+  const r = App.getResearcher(slug);
+
+  // Shouldn't happen normally but handles bad/old URLs gracefully
+  if (!r) {
+    document.getElementById('profile-hero-content').innerHTML =
+      '<h2>Researcher not found</h2><p><a href="researchers.html" style="color:#fff">← Back to all researchers</a></p>';
+    return;
+  }
+
+  // Update page title and hero with the researcher's name and role
+  document.title = `${r.name} — Aston CS Research Explorer`;
+  document.getElementById('profile-hero-content').innerHTML = `
+    <h1 style="font-size:1.6rem;font-weight:800">${(r.honorific ? r.honorific + ' ' : '') + r.name}</h1>
+    <p style="opacity:0.85">${r.role || r.department}</p>
+  `;
+
+  // Reveal the profile header and tabs now that we have data
+  document.getElementById('profile-header').style.display = 'flex';
+  document.getElementById('profile-tabs').style.display = 'flex';
+
+  // Insert the photo (or initials placeholder if no photo)
+  document.getElementById('profile-photo-slot').appendChild(App.avatarEl(r, 'lg'));
+
+  // Fill in name, honorific, role
+  document.getElementById('profile-honorific').textContent = r.honorific || '';
+  document.getElementById('profile-name').textContent = r.name;
+  document.getElementById('profile-role').textContent = r.role || '';
+
+  // Department badge - colour coded by dept (3 colours matching the network graph)
+  const deptBadge = document.getElementById('profile-dept');
+  deptBadge.textContent = r.department;
+  const isAI = r.department.includes('AI') || r.department.includes('Robotic');
+  const isMaths = r.department.includes('Mathematics') || r.department.includes('Electronics');
+  deptBadge.style.background = isAI ? 'rgba(46,139,87,0.1)' : isMaths ? 'rgba(123,94,167,0.1)' : 'rgba(26,111,173,0.1)';
+  deptBadge.style.color = isAI ? '#2e8b57' : isMaths ? '#7b5ea7' : '#1a6fad';
+
+  // Build external link buttons (Aston profile is always shown, others only if data exists)
+  const linksDiv = document.getElementById('profile-links');
+  linksDiv.innerHTML = '';
+
+  const addLink = (href, label) => {
+    const a = document.createElement('a');
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.className = 'profile-link-btn';
+    a.textContent = label;
+    linksDiv.appendChild(a);
+  };
+
+  addLink(r.profile_url, '🔗 Aston Profile');
+  if (r.orcid) addLink(r.orcid, '🆔 ORCID');
+  if (r.scopus_url) addLink(r.scopus_url, '📊 Scopus');
+  if (r.email) addLink(`mailto:${r.email}`, '✉ Email');
+
+  // Biography section - only render if we actually have text
+  if (r.biography) {
+    document.getElementById('card-bio').style.display = 'block';
+    document.getElementById('bio-text').textContent = r.biography;
+  }
+
+  // Research interests list
+  if (r.research_interests && r.research_interests.length > 0) {
+    document.getElementById('card-interests').style.display = 'block';
+    const list = document.getElementById('interests-list');
+    r.research_interests.forEach(interest => {
+      const li = document.createElement('li');
+      li.textContent = interest;
+      list.appendChild(li);
+    });
+  }
+
+  // CS topic category tags — clicking one goes to the topics page for that category
+  if (r.cs_topics && r.cs_topics.length > 0) {
+    document.getElementById('card-cs-topics').style.display = 'block';
+    const container = document.getElementById('cs-topics-container');
+    r.cs_topics.forEach(topic => {
+      const tag = document.createElement('span');
+      tag.className = 'keyword-tag';
+      tag.textContent = topic;
+      tag.style.cursor = 'pointer';
+      tag.style.padding = '0.35rem 0.9rem';
+      tag.addEventListener('click', () => {
+        window.location.href = `topics.html?topic=${encodeURIComponent(topic)}`;
+      });
+      container.appendChild(tag);
+    });
+  }
+
+  // Industry & partner links
+  if (r.industry_links && r.industry_links.length > 0) {
+    document.getElementById('card-industry').style.display = 'block';
+    const list = document.getElementById('industry-list');
+    r.industry_links.forEach(link => {
+      const li = document.createElement('li');
+      li.textContent = link;
+      list.appendChild(li);
+    });
+  }
+
+  // Fingerprint keyword cloud - font size scaled by rank/percentage from Elsevier
+  const fpContainer = document.getElementById('fingerprint-container');
+  fpContainer.innerHTML = '';
+  if (r.fingerprint_keywords && r.fingerprint_keywords.length > 0) {
+    r.fingerprint_keywords.forEach(kw => {
+      const span = document.createElement('span');
+      span.className = 'cloud-word';
+      span.textContent = kw.keyword;
+      // Scale between 0.85rem and 1.6rem based on relevance rank
+      const scale = 0.85 + ((kw.rank || kw.percentage / 100 || 0.5)) * 0.8;
+      span.style.fontSize = `${Math.min(scale, 1.6)}rem`;
+      span.title = kw.percentage ? `${kw.percentage}% relevance` : '';
+      span.addEventListener('click', () => {
+        window.location.href = `researchers.html?keyword=${encodeURIComponent(kw.keyword)}`;
+      });
+      fpContainer.appendChild(span);
+    });
+  } else {
+    fpContainer.innerHTML = '<p style="color:var(--text-muted)">No fingerprint data available.</p>';
+  }
+
+  // Citation impact card - only show if the researcher has any recorded citations
+  if (r.total_citations > 0 || r.h_index > 0) {
+    document.getElementById('card-impact').style.display = 'block';
+    const statsGrid = document.getElementById('impact-stats');
+    const items = [
+      { label: 'Total Citations', value: r.total_citations },
+      { label: 'h-index (sample)', value: r.h_index },
+      { label: 'Publications shown', value: r.total_publications },
+    ];
+    items.forEach(({ label, value }) => {
+      const div = document.createElement('div');
+      div.className = 'impact-stat';
+      div.innerHTML = `<span class="impact-number">${value}</span><span class="impact-label">${label}</span>`;
+      statsGrid.appendChild(div);
+    });
+  }
+
+  // Publications by year chart - group pubs by year and render a small bar chart
+  if (r.publications && r.publications.length > 0) {
+    document.getElementById('card-pub-chart').style.display = 'block';
+    const yearCounts = {};
+    r.publications.forEach(p => {
+      if (p.year) yearCounts[p.year] = (yearCounts[p.year] || 0) + 1;
+    });
+    const years = Object.keys(yearCounts).sort();
+    new Chart(document.getElementById('pub-year-chart'), {
+      type: 'bar',
+      data: {
+        labels: years,
+        datasets: [{
+          data: years.map(y => yearCounts[y]),
+          backgroundColor: 'rgba(0,48,130,0.7)',
+          borderRadius: 4,
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+          y: { ticks: { stepSize: 1 }, grid: { color: '#f0f0f0' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+  }
+
+  // Publications list - each item shows title, year, type, authors, DOI, and citation count
+  document.getElementById('pure-link').href = r.profile_url + 'publications/';
+  const pubList = document.getElementById('pub-list');
+  pubList.innerHTML = '';
+
+  if (r.publications && r.publications.length > 0) {
+    document.getElementById('pub-total-badge').textContent = `(${r.publications.length} shown)`;
+    r.publications.forEach(p => {
+      const li = document.createElement('li');
+      li.className = 'pub-item';
+      // Make the title a link if we have a URL for it
+      const titleEl = p.url
+        ? `<a class="pub-title" href="${p.url}" target="_blank" rel="noopener">${p.title}</a>`
+        : `<span class="pub-title">${p.title}</span>`;
+
+      // Citation badge only appears if we have a non-zero count from the portal
+      const citeBadge = p.citations > 0
+        ? `<span class="cite-badge" title="Citations (Scopus/SciVal)">${p.citations} citation${p.citations !== 1 ? 's' : ''}</span>`
+        : '';
+      li.innerHTML = `
+        ${titleEl}
+        <div class="pub-meta">
+          ${p.year ? `<span class="pub-year">${p.year}</span>` : ''}
+          ${p.type ? `<span class="pub-type">${p.type}</span>` : ''}
+          ${p.journal ? `<span>${p.journal}</span>` : ''}
+          ${p.authors && p.authors.length > 0 ? `<span style="color:var(--text-muted)">${p.authors.join(', ')}</span>` : ''}
+          ${p.doi ? `<a href="${p.doi}" target="_blank" rel="noopener" style="font-size:0.78rem">DOI ↗</a>` : ''}
+          ${citeBadge}
+        </div>`;
+      pubList.appendChild(li);
+    });
+  } else {
+    pubList.innerHTML = '<li style="color:var(--text-muted);padding:1rem">No publications in preview data. <a href="' + r.profile_url + 'publications/" target="_blank">View on Aston Research Explorer ↗</a></li>';
+  }
+
+  // Connections tab - find all network edges involving this researcher, sorted by strength
+  const connectionsDiv = document.getElementById('connections-list');
+  const nodeEdges = network.edges.filter(e => e.source === slug || e.target === slug);
+  nodeEdges.sort((a, b) => b.weight - a.weight); // strongest connections first
+
+  if (nodeEdges.length === 0) {
+    connectionsDiv.innerHTML = '<p style="color:var(--text-muted)">No shared research topics found with other researchers.</p>';
+  } else {
+    nodeEdges.forEach(edge => {
+      // Work out which end of the edge is the "other" person
+      const otherSlug = edge.source === slug ? edge.target : edge.source;
+      const other = App.getResearcher(otherSlug);
+      if (!other) return;
+      const card = App.buildResearcherCard(other);
+      // Add a note below the card showing which keywords they share
+      const note = document.createElement('div');
+      note.style.cssText = 'font-size:0.75rem;color:var(--text-muted);padding:0 1.25rem 0.75rem;';
+      note.textContent = `Shared: ${edge.shared_keywords.slice(0, 3).join(', ')}`;
+      card.appendChild(note);
+      connectionsDiv.appendChild(card);
+    });
+  }
+
+  // Tab switching logic - show/hide panels based on which button is clicked
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+});
+</script>
+</body>
+</html>

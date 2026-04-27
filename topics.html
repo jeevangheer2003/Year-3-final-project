@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Topics — Aston CS Research Explorer</title>
+  <meta name="description" content="Browse 12 curated CS research topic categories across the Aston CS department. Discover research strengths, emerging areas, and find researchers by topic." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23003082'/><text x='16' y='22' text-anchor='middle' font-family='Arial' font-size='18' font-weight='bold' fill='white'>A</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Each row in the topics list on the left column */
+    .topic-item {
+      display: flex; align-items: center; gap: 1rem;
+      padding: 0.85rem 1rem; border: 1px solid var(--border);
+      border-radius: var(--radius-sm); cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+      background: var(--card-bg);
+    }
+    .topic-item:hover { border-color: var(--aston-navy); background: #f8faff; }
+    .topic-item.selected { border-color: var(--aston-navy); background: #eef2ff; }
+
+    /* Navy pill showing how many researchers work in this topic */
+    .topic-count {
+      background: var(--aston-navy); color: #fff;
+      border-radius: 50px; font-size: 0.75rem; font-weight: 700;
+      padding: 0.15rem 0.6rem; min-width: 28px; text-align: center; flex-shrink: 0;
+    }
+
+    /* Progress bar - width is set inline based on count vs max count */
+    .topic-bar-wrap { flex: 1; height: 6px; background: var(--border); border-radius: 3px; }
+    .topic-bar { height: 6px; background: var(--aston-navy); border-radius: 3px; }
+
+    .topic-name { font-size: 0.9rem; font-weight: 600; min-width: 180px; }
+    .topics-list { display: flex; flex-direction: column; gap: 0.5rem; }
+
+    /* Right panel sticks to the viewport top while scrolling the left list */
+    #selected-panel { position: sticky; top: 80px; }
+
+    /* Small label showing which thesaurus a keyword came from */
+    .thesaurus-badge {
+      font-size: 0.7rem; padding: 0.15rem 0.5rem;
+      border-radius: 4px; background: var(--bg); border: 1px solid var(--border);
+      color: var(--text-muted); flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">
+    <div class="brand-icon">A</div>
+    CS Research Explorer
+  </a>
+  <button class="nav-hamburger" aria-label="Toggle navigation">&#9776;</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="researchers.html">Researchers</a></li>
+    <li><a href="network.html">Network</a></li>
+    <li><a href="map.html">Global Map</a></li>
+    <li><a href="topics.html">Topics</a></li>
+  </ul>
+</nav>
+
+<section class="page-hero">
+  <h1>Research Topics</h1>
+  <p>Browse the 12 CS research topic categories covered across the department</p>
+  <!-- Search filters the topic list in real time -->
+  <div class="search-wrapper">
+    <span class="search-icon">&#128269;</span>
+    <input type="text" id="topic-search" placeholder="Search topics…" autocomplete="off" />
+  </div>
+</section>
+
+<main class="main-content">
+
+  <!-- Strengths & Gaps section: topics with 10+ researchers = strength, 6 or fewer = emerging area -->
+  <div class="two-col" style="margin-bottom:2rem;align-items:start">
+    <div class="content-card" style="margin:0">
+      <h2 style="color:#2e8b57;margin-bottom:0.75rem">&#9679; Research Strengths</h2>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:1rem">Topics with 10 or more researchers — key areas of departmental excellence.</p>
+      <!-- Tags filled in by JS below -->
+      <div id="strengths-list" style="display:flex;flex-wrap:wrap;gap:0.5rem"></div>
+    </div>
+    <div class="content-card" style="margin:0">
+      <h2 style="color:var(--aston-red);margin-bottom:0.75rem">&#9679; Emerging Areas</h2>
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:1rem">Topics with 6 or fewer researchers — areas with room to grow and potential opportunities for new expertise.</p>
+      <!-- Tags filled in by JS below -->
+      <div id="gaps-list" style="display:flex;flex-wrap:wrap;gap:0.5rem"></div>
+    </div>
+  </div>
+
+  <!-- Bar chart showing the top 15 topics by researcher count -->
+  <div class="viz-panel" style="margin-bottom:2rem">
+    <div class="viz-header">
+      <h3>CS Research Topic Areas by Number of Researchers</h3>
+    </div>
+    <div class="viz-body" style="padding:1.5rem">
+      <div class="chart-container" style="height:320px">
+        <canvas id="topics-overview-chart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- Two-column layout: scrollable topic list on the left, detail panel on the right -->
+  <div class="two-col" style="align-items:start">
+
+    <div>
+      <div class="section-header" style="margin-top:0">
+        <!-- Badge updates to show how many topics match the current search -->
+        <h2>All Topics <span id="topic-count-badge" style="font-size:0.875rem;font-weight:400;color:var(--text-muted)"></span></h2>
+      </div>
+      <div class="topics-list" id="topics-list">
+        <div class="loading"><div class="loading-spinner"></div>Loading…</div>
+      </div>
+    </div>
+
+    <!-- Right panel: shows researchers for the selected topic. Sticky so it stays visible while scrolling -->
+    <div id="selected-panel">
+      <div class="section-header" style="margin-top:0">
+        <h2 id="selected-title">Select a topic</h2>
+      </div>
+      <div id="selected-content">
+        <div class="content-card" style="margin-top:0">
+          <p style="color:var(--text-muted)">Click any topic on the left to see which researchers work in that area.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  App.setActiveNav();
+  const { topicsCurated, researchers } = await App.init();
+
+  // All 12 curated CS topic categories (sorted by researcher count, already sorted by build_curated.py)
+  const allTopics = topicsCurated;
+
+  // filteredTopics changes when the user searches; selectedTopic tracks the clicked item
+  let filteredTopics = allTopics;
+  let selectedTopic = null;
+
+  // Build the Research Strengths & Emerging Areas tag lists
+  // Strengths = 10+ researchers, Emerging = 6 or fewer researchers
+  const strengthsList = document.getElementById('strengths-list');
+  const gapsList = document.getElementById('gaps-list');
+  allTopics.forEach(t => {
+    const tag = document.createElement('span');
+    tag.className = 'keyword-tag';
+    tag.textContent = `${t.topic} (${t.count})`;
+    tag.style.cursor = 'pointer';
+    tag.addEventListener('click', () => {
+      selectedTopic = t;
+      document.querySelectorAll('.topic-item').forEach(el => el.classList.remove('selected'));
+      renderSelected(t);
+      document.getElementById('topics-list').scrollIntoView({ behavior: 'smooth' });
+    });
+    if (t.count >= 10) {
+      tag.style.background = 'rgba(46,139,87,0.12)';
+      tag.style.color = '#2e8b57';
+      tag.style.borderColor = 'rgba(46,139,87,0.3)';
+      strengthsList.appendChild(tag);
+    } else if (t.count <= 6) {
+      tag.style.background = 'rgba(196,18,48,0.08)';
+      tag.style.color = '#c41230';
+      tag.style.borderColor = 'rgba(196,18,48,0.2)';
+      gapsList.appendChild(tag);
+    }
+  });
+  if (strengthsList.children.length === 0)
+    strengthsList.innerHTML = '<p style="color:var(--text-muted);font-size:0.85rem">None found.</p>';
+  if (gapsList.children.length === 0)
+    gapsList.innerHTML = '<p style="color:var(--text-muted);font-size:0.85rem">None found.</p>';
+
+  // Horizontal bar chart of all 12 curated topics
+  new Chart(document.getElementById('topics-overview-chart'), {
+    type: 'bar',
+    data: {
+      labels: allTopics.map(t => t.topic),
+      datasets: [{
+        data: allTopics.map(t => t.count),
+        backgroundColor: allTopics.map((_, i) => i < 3
+          ? 'rgba(196,18,48,0.75)'
+          : i < 7 ? 'rgba(0,48,130,0.7)' : 'rgba(26,111,173,0.55)'),
+        borderRadius: 5,
+      }]
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { ticks: { stepSize: 2 }, grid: { color: '#f0f0f0' } },
+        y: { ticks: { font: { size: 11 } } }
+      }
+    }
+  });
+
+  // Rebuild the topics list (called on load and every time the search changes)
+  function renderTopics() {
+    const list = document.getElementById('topics-list');
+    list.innerHTML = '';
+    const maxCount = filteredTopics[0]?.count || 1;
+    document.getElementById('topic-count-badge').textContent = `(${filteredTopics.length})`;
+
+    if (filteredTopics.length === 0) {
+      list.innerHTML = '<p style="color:var(--text-muted);padding:1rem">No topics found.</p>';
+      return;
+    }
+
+    filteredTopics.forEach(t => {
+      const item = document.createElement('div');
+      item.className = 'topic-item' + (selectedTopic?.topic === t.topic ? ' selected' : '');
+
+      item.innerHTML = `
+        <span class="topic-count">${t.count}</span>
+        <span class="topic-name">${t.topic}</span>
+        <div class="topic-bar-wrap">
+          <div class="topic-bar" style="width:${(t.count/maxCount)*100}%"></div>
+        </div>
+      `;
+      item.addEventListener('click', () => {
+        selectedTopic = t;
+        document.querySelectorAll('.topic-item').forEach(el => el.classList.remove('selected'));
+        item.classList.add('selected');
+        renderSelected(t);
+      });
+      list.appendChild(item);
+    });
+  }
+
+  // Show researchers for the chosen topic in the right panel
+  function renderSelected(topic) {
+    document.getElementById('selected-title').textContent = topic.topic;
+    const panel = document.getElementById('selected-content');
+    panel.innerHTML = '';
+
+    const card = document.createElement('div');
+    card.className = 'content-card';
+    card.style.marginTop = '0';
+    card.innerHTML = `
+      <h2>${topic.researchers.length} researcher${topic.researchers.length !== 1 ? 's' : ''} in this area</h2>
+      <p style="margin-bottom:1rem; font-size:0.85rem; color:var(--text-muted)">
+        Click a researcher to view their full profile.
+      </p>`;
+
+    const grid = document.createElement('div');
+    grid.style.cssText = 'display:flex;flex-direction:column;gap:0.75rem';
+
+    topic.researchers.forEach(entry => {
+      const r = App.getResearcher(entry.slug);
+      if (!r) return;
+      const row = document.createElement('div');
+      row.style.cssText = 'display:flex;align-items:center;gap:0.75rem;cursor:pointer;padding:0.5rem;border-radius:6px;transition:background 0.15s';
+      row.addEventListener('mouseover', () => row.style.background = 'var(--bg)');
+      row.addEventListener('mouseout', () => row.style.background = '');
+      row.appendChild(App.avatarEl(r));
+      const info = document.createElement('div');
+      info.innerHTML = `<strong style="font-size:0.9rem">${(r.honorific ? r.honorific + ' ' : '') + r.name}</strong><br><span style="font-size:0.78rem;color:var(--text-muted)">${r.role || r.department}</span>`;
+      row.appendChild(info);
+      row.addEventListener('click', () => {
+        window.location.href = `researcher.html?slug=${r.slug}`;
+      });
+      grid.appendChild(row);
+    });
+
+    card.appendChild(grid);
+    panel.appendChild(card);
+  }
+
+  // Filter topics as the user types in the search box
+  document.getElementById('topic-search').addEventListener('input', function() {
+    const q = this.value.toLowerCase();
+    filteredTopics = q ? allTopics.filter(t => t.topic.toLowerCase().includes(q)) : allTopics;
+    renderTopics();
+  });
+
+  // If page loaded with a ?topic= param, auto-select that topic
+  const preTopic = App.getParam('topic');
+  if (preTopic) {
+    const found = allTopics.find(t => t.topic.toLowerCase() === preTopic.toLowerCase());
+    if (found) {
+      selectedTopic = found;
+      renderSelected(found);
+    }
+  }
+
+  renderTopics();
+});
+</script>
+</body>
+</html>

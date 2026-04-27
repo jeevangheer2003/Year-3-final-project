@@ -1,0 +1,2914 @@
+{
+  "aston": {
+    "lat": 52.4862,
+    "lng": -1.8904,
+    "name": "Aston University",
+    "city": "Birmingham, UK"
+  },
+  "institutions": [
+    {
+      "institution": "Weizmann Institute of Science",
+      "country": "Israel",
+      "lat": 31.9082,
+      "lng": 34.8041,
+      "researchers": [
+        {
+          "slug": "david-saad",
+          "name": "David Saad",
+          "honorific": "Professor",
+          "department": "Applied Mathematics & Data Science"
+        },
+        {
+          "slug": "igor-yurkevich",
+          "name": "Igor Yurkevich",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Information Theory",
+        "Quantum Many-Body"
+      ]
+    },
+    {
+      "institution": "ETH Zurich",
+      "country": "Switzerland",
+      "lat": 47.3769,
+      "lng": 8.548,
+      "researchers": [
+        {
+          "slug": "maria-chli",
+          "name": "Maria Chli",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        },
+        {
+          "slug": "dmitry-nerukh",
+          "name": "Dmitry Nerukh",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "AI / Robotics",
+        "Computational Biology"
+      ]
+    },
+    {
+      "institution": "University of Toronto",
+      "country": "Canada",
+      "lat": 43.6629,
+      "lng": -79.3957,
+      "researchers": [
+        {
+          "slug": "shereen-fouad",
+          "name": "Dr Shereen Fouad",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        },
+        {
+          "slug": "ziyang-wang",
+          "name": "Ziyang Wang",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Explainable AI",
+        "Vision Transformers"
+      ]
+    },
+    {
+      "institution": "COMSATS University Islamabad",
+      "country": "Pakistan",
+      "lat": 33.7215,
+      "lng": 73.0433,
+      "researchers": [
+        {
+          "slug": "hassan-aqeel-khan",
+          "name": "Dr Hassan Aqeel Khan",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        },
+        {
+          "slug": "shahbaz-khan",
+          "name": "Muhammad Shahbaz Khan",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Medical AI",
+        "Image Encryption"
+      ]
+    },
+    {
+      "institution": "University of New South Wales",
+      "country": "Australia",
+      "lat": -33.9173,
+      "lng": 151.2313,
+      "researchers": [
+        {
+          "slug": "nitin-naik",
+          "name": "Nitin Naik",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        },
+        {
+          "slug": "sourav-saha",
+          "name": "Sourav Saha",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Cybersecurity",
+        "IoT Security"
+      ]
+    },
+    {
+      "institution": "Universidade de São Paulo",
+      "country": "Brazil",
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "researchers": [
+        {
+          "slug": "roberto-alamino",
+          "name": "Roberto Alamino",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        },
+        {
+          "slug": "juan-neirotti",
+          "name": "Juan Neirotti",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Complex Systems",
+        "Opinion Dynamics"
+      ]
+    },
+    {
+      "institution": "Sharif University of Technology",
+      "country": "Iran",
+      "lat": 35.7035,
+      "lng": 51.3497,
+      "researchers": [
+        {
+          "slug": "farzaneh-farhadi",
+          "name": "Dr Farzaneh Farhadi",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        },
+        {
+          "slug": "alireza-rastegarpanah",
+          "name": "Alireza Rastegarpanah",
+          "honorific": "Dr, Visiting Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Game Theory",
+        "Robotics"
+      ]
+    },
+    {
+      "institution": "University of Edinburgh",
+      "country": "UK",
+      "lat": 55.9486,
+      "lng": -3.1999,
+      "researchers": [
+        {
+          "slug": "harry-goldingay",
+          "name": "Harry Goldingay",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        },
+        {
+          "slug": "xuhan-zhang",
+          "name": "Xuhan Zhang",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Machine Learning",
+        "Knowledge Representation"
+      ]
+    },
+    {
+      "institution": "Peking University",
+      "country": "China",
+      "lat": 39.9987,
+      "lng": 116.316,
+      "researchers": [
+        {
+          "slug": "ziyang-wang",
+          "name": "Ziyang Wang",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        },
+        {
+          "slug": "xuhan-zhang",
+          "name": "Xuhan Zhang",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Medical Image Segmentation",
+        "NLP"
+      ]
+    },
+    {
+      "institution": "University of Melbourne",
+      "country": "Australia",
+      "lat": -37.7963,
+      "lng": 144.9614,
+      "researchers": [
+        {
+          "slug": "lucy-bastin",
+          "name": "Lucy Bastin",
+          "honorific": "Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Biodiversity Informatics"
+      ]
+    },
+    {
+      "institution": "GBIF (Global Biodiversity Information Facility)",
+      "country": "Denmark",
+      "lat": 55.6867,
+      "lng": 12.57,
+      "researchers": [
+        {
+          "slug": "lucy-bastin",
+          "name": "Lucy Bastin",
+          "honorific": "Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Open Data"
+      ]
+    },
+    {
+      "institution": "NASA Goddard Space Flight Center",
+      "country": "USA",
+      "lat": 38.9929,
+      "lng": -76.8481,
+      "researchers": [
+        {
+          "slug": "lucy-bastin",
+          "name": "Lucy Bastin",
+          "honorific": "Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Remote Sensing"
+      ]
+    },
+    {
+      "institution": "CSIRO",
+      "country": "Australia",
+      "lat": -35.2809,
+      "lng": 149.13,
+      "researchers": [
+        {
+          "slug": "lucy-bastin",
+          "name": "Lucy Bastin",
+          "honorific": "Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Environmental Science"
+      ]
+    },
+    {
+      "institution": "University of Zurich",
+      "country": "Switzerland",
+      "lat": 47.3769,
+      "lng": 8.5417,
+      "researchers": [
+        {
+          "slug": "lucy-bastin",
+          "name": "Lucy Bastin",
+          "honorific": "Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "GIS"
+      ]
+    },
+    {
+      "institution": "Santa Fe Institute",
+      "country": "USA",
+      "lat": 35.7039,
+      "lng": -105.9382,
+      "researchers": [
+        {
+          "slug": "david-saad",
+          "name": "David Saad",
+          "honorific": "Professor",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Complex Systems"
+      ]
+    },
+    {
+      "institution": "École Normale Supérieure",
+      "country": "France",
+      "lat": 48.8466,
+      "lng": 2.3444,
+      "researchers": [
+        {
+          "slug": "david-saad",
+          "name": "David Saad",
+          "honorific": "Professor",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Statistical Physics"
+      ]
+    },
+    {
+      "institution": "Tokyo Institute of Technology",
+      "country": "Japan",
+      "lat": 35.605,
+      "lng": 139.6831,
+      "researchers": [
+        {
+          "slug": "david-saad",
+          "name": "David Saad",
+          "honorific": "Professor",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Neural Networks"
+      ]
+    },
+    {
+      "institution": "Universidad de Murcia",
+      "country": "Spain",
+      "lat": 37.9864,
+      "lng": -1.13,
+      "researchers": [
+        {
+          "slug": "jose-m-alcaraz-calero",
+          "name": "Jose M Alcaraz Calero",
+          "honorific": "Professor",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "5G / Cloud"
+      ]
+    },
+    {
+      "institution": "NIST",
+      "country": "USA",
+      "lat": 39.1329,
+      "lng": -77.2152,
+      "researchers": [
+        {
+          "slug": "jose-m-alcaraz-calero",
+          "name": "Jose M Alcaraz Calero",
+          "honorific": "Professor",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "institution": "University of Ottawa",
+      "country": "Canada",
+      "lat": 45.4231,
+      "lng": -75.6831,
+      "researchers": [
+        {
+          "slug": "jose-m-alcaraz-calero",
+          "name": "Jose M Alcaraz Calero",
+          "honorific": "Professor",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Network Security"
+      ]
+    },
+    {
+      "institution": "Universidade Federal de Ouro Preto",
+      "country": "Brazil",
+      "lat": -20.3855,
+      "lng": -43.5035,
+      "researchers": [
+        {
+          "slug": "elizabeth-wanner",
+          "name": "Elizabeth Wanner",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Evolutionary Algorithms"
+      ]
+    },
+    {
+      "institution": "University of Coimbra",
+      "country": "Portugal",
+      "lat": 40.2033,
+      "lng": -8.4103,
+      "researchers": [
+        {
+          "slug": "elizabeth-wanner",
+          "name": "Elizabeth Wanner",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Metaheuristics"
+      ]
+    },
+    {
+      "institution": "Politecnico di Torino",
+      "country": "Italy",
+      "lat": 45.0632,
+      "lng": 7.6596,
+      "researchers": [
+        {
+          "slug": "alina-patelli",
+          "name": "Alina Patelli",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Traffic Modelling"
+      ]
+    },
+    {
+      "institution": "TU Dortmund",
+      "country": "Germany",
+      "lat": 51.4924,
+      "lng": 7.4123,
+      "researchers": [
+        {
+          "slug": "alina-patelli",
+          "name": "Alina Patelli",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Evolutionary Computing"
+      ]
+    },
+    {
+      "institution": "Massachusetts Institute of Technology",
+      "country": "USA",
+      "lat": 42.3601,
+      "lng": -71.0942,
+      "researchers": [
+        {
+          "slug": "maria-chli",
+          "name": "Maria Chli",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Multi-Agent Systems"
+      ]
+    },
+    {
+      "institution": "University of Sheffield",
+      "country": "UK",
+      "lat": 53.3811,
+      "lng": -1.4701,
+      "researchers": [
+        {
+          "slug": "alexandros-giagkos",
+          "name": "Alexandros Giagkos",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Robotics"
+      ]
+    },
+    {
+      "institution": "Aristotle University of Thessaloniki",
+      "country": "Greece",
+      "lat": 40.6296,
+      "lng": 22.9568,
+      "researchers": [
+        {
+          "slug": "alexandros-giagkos",
+          "name": "Alexandros Giagkos",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "UAVs"
+      ]
+    },
+    {
+      "institution": "Technical University of Munich",
+      "country": "Germany",
+      "lat": 48.1497,
+      "lng": 11.568,
+      "researchers": [
+        {
+          "slug": "martin-rudorfer",
+          "name": "Dr Martin Rudorfer",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Robotics"
+      ]
+    },
+    {
+      "institution": "DLR (German Aerospace Center)",
+      "country": "Germany",
+      "lat": 48.085,
+      "lng": 11.28,
+      "researchers": [
+        {
+          "slug": "martin-rudorfer",
+          "name": "Dr Martin Rudorfer",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Manipulation"
+      ]
+    },
+    {
+      "institution": "Cairo University",
+      "country": "Egypt",
+      "lat": 30.0263,
+      "lng": 31.2079,
+      "researchers": [
+        {
+          "slug": "shereen-fouad",
+          "name": "Dr Shereen Fouad",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Medical Imaging"
+      ]
+    },
+    {
+      "institution": "University of Auckland",
+      "country": "New Zealand",
+      "lat": -36.8523,
+      "lng": 174.7691,
+      "researchers": [
+        {
+          "slug": "hassan-aqeel-khan",
+          "name": "Dr Hassan Aqeel Khan",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Neuroscience"
+      ]
+    },
+    {
+      "institution": "University of Lorraine",
+      "country": "France",
+      "lat": 48.6921,
+      "lng": 6.1844,
+      "researchers": [
+        {
+          "slug": "paul-grace",
+          "name": "Paul Grace",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Distributed Systems"
+      ]
+    },
+    {
+      "institution": "Trinity College Dublin",
+      "country": "Ireland",
+      "lat": 53.3439,
+      "lng": -6.2544,
+      "researchers": [
+        {
+          "slug": "paul-grace",
+          "name": "Paul Grace",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "IoT Interoperability"
+      ]
+    },
+    {
+      "institution": "IIT Delhi",
+      "country": "India",
+      "lat": 28.5455,
+      "lng": 77.1926,
+      "researchers": [
+        {
+          "slug": "nitin-naik",
+          "name": "Nitin Naik",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "AI / Security"
+      ]
+    },
+    {
+      "institution": "University of Geneva",
+      "country": "Switzerland",
+      "lat": 46.2044,
+      "lng": 6.1432,
+      "researchers": [
+        {
+          "slug": "ulysses-bernardet",
+          "name": "Ulysses Bernardet",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Virtual Humans"
+      ]
+    },
+    {
+      "institution": "University of Southern California",
+      "country": "USA",
+      "lat": 34.0224,
+      "lng": -118.2851,
+      "researchers": [
+        {
+          "slug": "ulysses-bernardet",
+          "name": "Ulysses Bernardet",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Social Robotics"
+      ]
+    },
+    {
+      "institution": "University of Groningen",
+      "country": "Netherlands",
+      "lat": 53.2194,
+      "lng": 6.5665,
+      "researchers": [
+        {
+          "slug": "james-borg",
+          "name": "Dr James Borg",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Cultural Evolution"
+      ]
+    },
+    {
+      "institution": "Perimeter Institute",
+      "country": "Canada",
+      "lat": 43.4723,
+      "lng": -80.5449,
+      "researchers": [
+        {
+          "slug": "roberto-alamino",
+          "name": "Roberto Alamino",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Quantum Computing"
+      ]
+    },
+    {
+      "institution": "Universidade de Coimbra",
+      "country": "Portugal",
+      "lat": 40.2033,
+      "lng": -8.4103,
+      "researchers": [
+        {
+          "slug": "vitor-jesus",
+          "name": "Dr Vitor Jesus",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Blockchain"
+      ]
+    },
+    {
+      "institution": "University of Lisbon",
+      "country": "Portugal",
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "researchers": [
+        {
+          "slug": "vitor-jesus",
+          "name": "Dr Vitor Jesus",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Privacy"
+      ]
+    },
+    {
+      "institution": "Yerevan State University",
+      "country": "Armenia",
+      "lat": 40.1872,
+      "lng": 44.5152,
+      "researchers": [
+        {
+          "slug": "lilit-hakobyan",
+          "name": "Lilit Hakobyan",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "HCI"
+      ]
+    },
+    {
+      "institution": "Pontifícia Universidade Católica do Rio Grande do Sul",
+      "country": "Brazil",
+      "lat": -30.0568,
+      "lng": -51.1761,
+      "researchers": [
+        {
+          "slug": "ricardo-melo-czekster",
+          "name": "Ricardo Melo Czekster",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Cyber-Physical Systems"
+      ]
+    },
+    {
+      "institution": "Xi'an Jiaotong University",
+      "country": "China",
+      "lat": 34.2658,
+      "lng": 108.9541,
+      "researchers": [
+        {
+          "slug": "zhuangzhuang-dai",
+          "name": "Dr Zhuangzhuang Dai",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Embedded Systems"
+      ]
+    },
+    {
+      "institution": "University of Hertfordshire",
+      "country": "UK",
+      "lat": 51.7526,
+      "lng": -0.242,
+      "researchers": [
+        {
+          "slug": "chloe-barnes",
+          "name": "Dr Chloe Barnes",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Artificial Life"
+      ]
+    },
+    {
+      "institution": "Universidad de Extremadura",
+      "country": "Spain",
+      "lat": 38.9862,
+      "lng": -6.3442,
+      "researchers": [
+        {
+          "slug": "luis-j-manso",
+          "name": "Luis J. Manso",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Robotics"
+      ]
+    },
+    {
+      "institution": "Vrije Universiteit Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3333,
+      "lng": 4.8666,
+      "researchers": [
+        {
+          "slug": "luis-j-manso",
+          "name": "Luis J. Manso",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Human-Robot Interaction"
+      ]
+    },
+    {
+      "institution": "University of Aberdeen",
+      "country": "UK",
+      "lat": 57.1645,
+      "lng": -2.0991,
+      "researchers": [
+        {
+          "slug": "hai-wang",
+          "name": "Hai Wang",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Semantic Web"
+      ]
+    },
+    {
+      "institution": "Fudan University",
+      "country": "China",
+      "lat": 31.2993,
+      "lng": 121.5097,
+      "researchers": [
+        {
+          "slug": "hai-wang",
+          "name": "Hai Wang",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Knowledge Graphs"
+      ]
+    },
+    {
+      "institution": "University of Glasgow",
+      "country": "UK",
+      "lat": 55.8721,
+      "lng": -4.2883,
+      "researchers": [
+        {
+          "slug": "amal-htait",
+          "name": "Dr Amal Htait",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "NLP"
+      ]
+    },
+    {
+      "institution": "Lebanese University",
+      "country": "Lebanon",
+      "lat": 33.8547,
+      "lng": 35.8623,
+      "researchers": [
+        {
+          "slug": "amal-htait",
+          "name": "Dr Amal Htait",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Information Retrieval"
+      ]
+    },
+    {
+      "institution": "Eötvös Loránd University",
+      "country": "Hungary",
+      "lat": 47.4979,
+      "lng": 19.0402,
+      "researchers": [
+        {
+          "slug": "aniko-ek%C3%A1rt",
+          "name": "Aniko Ekárt",
+          "honorific": "Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Evolutionary Computing"
+      ]
+    },
+    {
+      "institution": "University of Szeged",
+      "country": "Hungary",
+      "lat": 46.256,
+      "lng": 20.1414,
+      "researchers": [
+        {
+          "slug": "aniko-ek%C3%A1rt",
+          "name": "Aniko Ekárt",
+          "honorific": "Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Genetic Algorithms"
+      ]
+    },
+    {
+      "institution": "Université Paris-Saclay",
+      "country": "France",
+      "lat": 48.709,
+      "lng": 2.17,
+      "researchers": [
+        {
+          "slug": "damien-foster",
+          "name": "Professor Damien Foster",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Statistical Physics"
+      ]
+    },
+    {
+      "institution": "IIT Kharagpur",
+      "country": "India",
+      "lat": 22.3149,
+      "lng": 87.3105,
+      "researchers": [
+        {
+          "slug": "sourav-saha",
+          "name": "Sourav Saha",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Blockchain"
+      ]
+    },
+    {
+      "institution": "Orange Labs",
+      "country": "France",
+      "lat": 48.8534,
+      "lng": 2.3488,
+      "researchers": [
+        {
+          "slug": "samara-mayhoub",
+          "name": "Samara Mayhoub",
+          "honorific": "Dr.",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "O-RAN / 5G"
+      ]
+    },
+    {
+      "institution": "Universitat Politècnica de Catalunya",
+      "country": "Spain",
+      "lat": 41.3887,
+      "lng": 2.1127,
+      "researchers": [
+        {
+          "slug": "samara-mayhoub",
+          "name": "Samara Mayhoub",
+          "honorific": "Dr.",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Radio Access Networks"
+      ]
+    },
+    {
+      "institution": "King Abdulaziz University",
+      "country": "Saudi Arabia",
+      "lat": 21.4858,
+      "lng": 39.1925,
+      "researchers": [
+        {
+          "slug": "shahbaz-khan",
+          "name": "Muhammad Shahbaz Khan",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "institution": "University of Cambridge",
+      "country": "UK",
+      "lat": 52.2054,
+      "lng": 0.1132,
+      "researchers": [
+        {
+          "slug": "andrew-mcmullan",
+          "name": "Professor Andrew McMullan",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Fluid Dynamics"
+      ]
+    },
+    {
+      "institution": "Technische Universität Berlin",
+      "country": "Germany",
+      "lat": 52.512,
+      "lng": 13.3268,
+      "researchers": [
+        {
+          "slug": "andrew-mcmullan",
+          "name": "Professor Andrew McMullan",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Computational Fluid Dynamics"
+      ]
+    },
+    {
+      "institution": "University of Lausanne",
+      "country": "Switzerland",
+      "lat": 46.5197,
+      "lng": 6.6323,
+      "researchers": [
+        {
+          "slug": "phil-weber",
+          "name": "Phil Weber",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Forensic Voice Comparison"
+      ]
+    },
+    {
+      "institution": "Bundeskriminalamt (BKA)",
+      "country": "Germany",
+      "lat": 50.0742,
+      "lng": 8.6441,
+      "researchers": [
+        {
+          "slug": "phil-weber",
+          "name": "Phil Weber",
+          "honorific": "Dr",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Speaker Recognition"
+      ]
+    },
+    {
+      "institution": "Pontificia Universidad Católica del Perú",
+      "country": "Peru",
+      "lat": -12.0699,
+      "lng": -77.079,
+      "researchers": [
+        {
+          "slug": "giorgio-morales",
+          "name": "Giorgio Morales",
+          "honorific": "Aston AI Fellow, PhD in Computer Science",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Satellite Imaging"
+      ]
+    },
+    {
+      "institution": "German Aerospace Center (DLR)",
+      "country": "Germany",
+      "lat": 48.085,
+      "lng": 11.28,
+      "researchers": [
+        {
+          "slug": "giorgio-morales",
+          "name": "Giorgio Morales",
+          "honorific": "Aston AI Fellow, PhD in Computer Science",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Remote Sensing"
+      ]
+    },
+    {
+      "institution": "Istanbul Technical University",
+      "country": "Turkey",
+      "lat": 41.1055,
+      "lng": 29.0247,
+      "researchers": [
+        {
+          "slug": "ferhat-sadak",
+          "name": "Ferhat Sadak",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Deep Learning"
+      ]
+    },
+    {
+      "institution": "Erasmus University Medical Center",
+      "country": "Netherlands",
+      "lat": 51.9091,
+      "lng": 4.4697,
+      "researchers": [
+        {
+          "slug": "ferhat-sadak",
+          "name": "Ferhat Sadak",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Medical AI"
+      ]
+    },
+    {
+      "institution": "KU Leuven",
+      "country": "Belgium",
+      "lat": 50.8786,
+      "lng": 4.7009,
+      "researchers": [
+        {
+          "slug": "alireza-rastegarpanah",
+          "name": "Alireza Rastegarpanah",
+          "honorific": "Dr, Visiting Professor",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Electric Vehicles"
+      ]
+    },
+    {
+      "institution": "Jadavpur University",
+      "country": "India",
+      "lat": 22.4979,
+      "lng": 88.3714,
+      "researchers": [
+        {
+          "slug": "amit-chattopadhyay",
+          "name": "Amit Chattopadhyay",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Statistical Physics"
+      ]
+    },
+    {
+      "institution": "Max Planck Institute for the Physics of Complex Systems",
+      "country": "Germany",
+      "lat": 51.0271,
+      "lng": 13.722,
+      "researchers": [
+        {
+          "slug": "amit-chattopadhyay",
+          "name": "Amit Chattopadhyay",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Nonequilibrium Systems"
+      ]
+    },
+    {
+      "institution": "Universidad Nacional de Córdoba",
+      "country": "Argentina",
+      "lat": -31.4135,
+      "lng": -64.1811,
+      "researchers": [
+        {
+          "slug": "juan-neirotti",
+          "name": "Juan Neirotti",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Statistical Mechanics"
+      ]
+    },
+    {
+      "institution": "Novosibirsk State University",
+      "country": "Russia",
+      "lat": 54.8439,
+      "lng": 83.0925,
+      "researchers": [
+        {
+          "slug": "dmitry-nerukh",
+          "name": "Dmitry Nerukh",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Molecular Dynamics"
+      ]
+    },
+    {
+      "institution": "Kyoto University",
+      "country": "Japan",
+      "lat": 35.0261,
+      "lng": 135.7809,
+      "researchers": [
+        {
+          "slug": "sotos-generalis",
+          "name": "Sotos Generalis",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Fluid Dynamics"
+      ]
+    },
+    {
+      "institution": "Universidad Politécnica de Madrid",
+      "country": "Spain",
+      "lat": 40.3882,
+      "lng": -3.6277,
+      "researchers": [
+        {
+          "slug": "sotos-generalis",
+          "name": "Sotos Generalis",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Turbulence"
+      ]
+    },
+    {
+      "institution": "Université Libre de Bruxelles",
+      "country": "Belgium",
+      "lat": 50.8126,
+      "lng": 4.3824,
+      "researchers": [
+        {
+          "slug": "philip-trevelyan",
+          "name": "Dr Philip Trevelyan",
+          "honorific": "",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Reaction-Diffusion"
+      ]
+    },
+    {
+      "institution": "University of Liège",
+      "country": "Belgium",
+      "lat": 50.5845,
+      "lng": 5.5653,
+      "researchers": [
+        {
+          "slug": "philip-trevelyan",
+          "name": "Dr Philip Trevelyan",
+          "honorific": "",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Chemical Engineering"
+      ]
+    },
+    {
+      "institution": "Universidad de Granada",
+      "country": "Spain",
+      "lat": 37.1773,
+      "lng": -3.5986,
+      "researchers": [
+        {
+          "slug": "laura-rebollo-neira",
+          "name": "Laura Rebollo-Neira",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Sparse Representation"
+      ]
+    },
+    {
+      "institution": "INRIA",
+      "country": "France",
+      "lat": 48.7028,
+      "lng": 2.1758,
+      "researchers": [
+        {
+          "slug": "laura-rebollo-neira",
+          "name": "Laura Rebollo-Neira",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Signal Processing"
+      ]
+    },
+    {
+      "institution": "Landau Institute for Theoretical Physics",
+      "country": "Russia",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "researchers": [
+        {
+          "slug": "igor-yurkevich",
+          "name": "Igor Yurkevich",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Condensed Matter Physics"
+      ]
+    },
+    {
+      "institution": "University of Western Australia",
+      "country": "Australia",
+      "lat": -31.9806,
+      "lng": 115.8191,
+      "researchers": [
+        {
+          "slug": "paul-griffiths",
+          "name": "Dr Paul Griffiths",
+          "honorific": "",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Boundary Layer Flow"
+      ]
+    },
+    {
+      "institution": "Keio University",
+      "country": "Japan",
+      "lat": 35.5481,
+      "lng": 139.6488,
+      "researchers": [
+        {
+          "slug": "paul-griffiths",
+          "name": "Dr Paul Griffiths",
+          "honorific": "",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Fluid Stability"
+      ]
+    },
+    {
+      "institution": "Observatoire de la Côte d'Azur",
+      "country": "France",
+      "lat": 43.7266,
+      "lng": 7.403,
+      "researchers": [
+        {
+          "slug": "jason-laurie",
+          "name": "Jason Laurie",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Wave Turbulence"
+      ]
+    },
+    {
+      "institution": "University of Warwick",
+      "country": "UK",
+      "lat": 52.3793,
+      "lng": -1.5617,
+      "researchers": [
+        {
+          "slug": "jason-laurie",
+          "name": "Jason Laurie",
+          "honorific": "Dr",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Turbulence"
+      ]
+    },
+    {
+      "institution": "Fraunhofer Institute for Solar Energy Systems",
+      "country": "Germany",
+      "lat": 47.9987,
+      "lng": 7.846,
+      "researchers": [
+        {
+          "slug": "andrew-cross",
+          "name": "Dr Andrew Cross",
+          "honorific": "",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Power Electronics"
+      ]
+    },
+    {
+      "institution": "University of Waterloo",
+      "country": "Canada",
+      "lat": 43.4723,
+      "lng": -80.5449,
+      "researchers": [
+        {
+          "slug": "andrew-cross",
+          "name": "Dr Andrew Cross",
+          "honorific": "",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "DC-DC Converters"
+      ]
+    },
+    {
+      "institution": "Imperial College London",
+      "country": "UK",
+      "lat": 51.4988,
+      "lng": -0.1749,
+      "researchers": [
+        {
+          "slug": "richard-martin",
+          "name": "Richard Martin",
+          "honorific": "Professor",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Biomaterials"
+      ]
+    },
+    {
+      "institution": "University of California San Francisco",
+      "country": "USA",
+      "lat": 37.7631,
+      "lng": -122.4586,
+      "researchers": [
+        {
+          "slug": "richard-martin",
+          "name": "Richard Martin",
+          "honorific": "Professor",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Bioglass / Tissue Engineering"
+      ]
+    },
+    {
+      "institution": "Toshiba Research Europe",
+      "country": "UK",
+      "lat": 52.2054,
+      "lng": 0.1132,
+      "researchers": [
+        {
+          "slug": "richard-nock",
+          "name": "Richard Nock",
+          "honorific": "Dr",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Quantum Cryptography"
+      ]
+    },
+    {
+      "institution": "Tohoku University",
+      "country": "Japan",
+      "lat": 38.2543,
+      "lng": 140.8741,
+      "researchers": [
+        {
+          "slug": "richard-nock",
+          "name": "Richard Nock",
+          "honorific": "Dr",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Quantum Key Distribution"
+      ]
+    },
+    {
+      "institution": "Fujitsu Laboratories",
+      "country": "Japan",
+      "lat": 35.6895,
+      "lng": 139.6917,
+      "researchers": [
+        {
+          "slug": "ian-phillips",
+          "name": "Ian Phillips",
+          "honorific": "Dr",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Photonics"
+      ]
+    },
+    {
+      "institution": "École Polytechnique Fédérale de Lausanne",
+      "country": "Switzerland",
+      "lat": 46.5197,
+      "lng": 6.566,
+      "researchers": [
+        {
+          "slug": "ian-phillips",
+          "name": "Ian Phillips",
+          "honorific": "Dr",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Optical Communications"
+      ]
+    },
+    {
+      "institution": "Ivan Franko National University of Lviv",
+      "country": "Ukraine",
+      "lat": 49.8397,
+      "lng": 24.0297,
+      "researchers": [
+        {
+          "slug": "petro-lutsyk",
+          "name": "Petro Lutsyk",
+          "honorific": "PhD, SFHEA",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Organic Electronics"
+      ]
+    },
+    {
+      "institution": "Jagiellonian University",
+      "country": "Poland",
+      "lat": 50.0647,
+      "lng": 19.945,
+      "researchers": [
+        {
+          "slug": "petro-lutsyk",
+          "name": "Petro Lutsyk",
+          "honorific": "PhD, SFHEA",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Photoluminescence"
+      ]
+    },
+    {
+      "institution": "Cambridge Graphene Centre",
+      "country": "UK",
+      "lat": 52.2054,
+      "lng": 0.1132,
+      "researchers": [
+        {
+          "slug": "alex-rozhin",
+          "name": "Alex Rozhin",
+          "honorific": "Dr",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Carbon Nanotubes"
+      ]
+    },
+    {
+      "institution": "National Institute for Materials Science",
+      "country": "Japan",
+      "lat": 36.0516,
+      "lng": 140.1245,
+      "researchers": [
+        {
+          "slug": "alex-rozhin",
+          "name": "Alex Rozhin",
+          "honorific": "Dr",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Fiber Lasers"
+      ]
+    },
+    {
+      "institution": "Tsinghua University",
+      "country": "China",
+      "lat": 40.0047,
+      "lng": 116.3221,
+      "researchers": [
+        {
+          "slug": "dan-dai",
+          "name": "Dan Dai",
+          "honorific": "",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Deep Learning"
+      ]
+    },
+    {
+      "institution": "University of Illinois Urbana-Champaign",
+      "country": "USA",
+      "lat": 40.102,
+      "lng": -88.2272,
+      "researchers": [
+        {
+          "slug": "dan-dai",
+          "name": "Dan Dai",
+          "honorific": "",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "institution": "University of Oxford",
+      "country": "UK",
+      "lat": 51.7548,
+      "lng": -1.2544,
+      "researchers": [
+        {
+          "slug": "thomas-harvey-ball",
+          "name": "Thomas Harvey-Ball",
+          "honorific": "",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "institution": "Karolinska Institutet",
+      "country": "Sweden",
+      "lat": 59.3505,
+      "lng": 18.0341,
+      "researchers": [
+        {
+          "slug": "rachel-dodd",
+          "name": "Rachel Dodd",
+          "honorific": "",
+          "department": "Applied AI & Robotics"
+        }
+      ],
+      "fields": [
+        "Digital Health"
+      ]
+    },
+    {
+      "institution": "Universidad Simón Bolívar",
+      "country": "Venezuela",
+      "lat": 10.4806,
+      "lng": -66.9036,
+      "researchers": [
+        {
+          "slug": "nestor-leal-lopez",
+          "name": "Nestor Leal Lopez",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Wireless Communications"
+      ]
+    },
+    {
+      "institution": "Universitat Politècnica de València",
+      "country": "Spain",
+      "lat": 39.4825,
+      "lng": -0.345,
+      "researchers": [
+        {
+          "slug": "nestor-leal-lopez",
+          "name": "Nestor Leal Lopez",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Signal Processing"
+      ]
+    },
+    {
+      "institution": "Bangladesh University of Engineering and Technology",
+      "country": "Bangladesh",
+      "lat": 23.726,
+      "lng": 90.394,
+      "researchers": [
+        {
+          "slug": "jahid-ali",
+          "name": "Jahid Ali",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Network Security"
+      ]
+    },
+    {
+      "institution": "University of Malaya",
+      "country": "Malaysia",
+      "lat": 3.1209,
+      "lng": 101.6535,
+      "researchers": [
+        {
+          "slug": "jahid-ali",
+          "name": "Jahid Ali",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Intrusion Detection"
+      ]
+    },
+    {
+      "institution": "University of Lagos",
+      "country": "Nigeria",
+      "lat": 6.5158,
+      "lng": 3.3898,
+      "researchers": [
+        {
+          "slug": "adebayo-daniel-omotola",
+          "name": "Adebayo Daniel Omotola",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "institution": "Universidade Federal do Rio Grande do Sul",
+      "country": "Brazil",
+      "lat": -30.0346,
+      "lng": -51.2177,
+      "researchers": [
+        {
+          "slug": "diego-souza",
+          "name": "Diego Souza",
+          "honorific": "MSc.",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Formal Methods"
+      ]
+    },
+    {
+      "institution": "IEEE Education Society",
+      "country": "USA",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "researchers": [
+        {
+          "slug": "dr-roy-benson",
+          "name": "Dr Roy Benson",
+          "honorific": "Dr",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Engineering Education"
+      ]
+    },
+    {
+      "institution": "Indian Institute of Technology Madras",
+      "country": "India",
+      "lat": 12.9915,
+      "lng": 80.2337,
+      "researchers": [
+        {
+          "slug": "abinaya-sowriraghavan",
+          "name": "Abinaya Sowriraghavan",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Healthcare AI"
+      ]
+    },
+    {
+      "institution": "University of Bari",
+      "country": "Italy",
+      "lat": 41.1171,
+      "lng": 16.8719,
+      "researchers": [
+        {
+          "slug": "maurizio-catucci",
+          "name": "Maurizio Catucci",
+          "honorific": "Dr",
+          "department": "Electronics & Computer Engineering"
+        }
+      ],
+      "fields": [
+        "Network Forensics"
+      ]
+    },
+    {
+      "institution": "Alan Turing Institute",
+      "country": "UK",
+      "lat": 51.531,
+      "lng": -0.123,
+      "researchers": [
+        {
+          "slug": "harry-flynn",
+          "name": "Dr Harry Flynn",
+          "honorific": "",
+          "department": "Applied Mathematics & Data Science"
+        }
+      ],
+      "fields": [
+        "Explainable AI"
+      ]
+    },
+    {
+      "institution": "University of Ghana",
+      "country": "Ghana",
+      "lat": 5.6502,
+      "lng": -0.1962,
+      "researchers": [
+        {
+          "slug": "dan-abudu",
+          "name": "Dan Abudu",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "institution": "Carnegie Mellon University",
+      "country": "USA",
+      "lat": 40.4433,
+      "lng": -79.9436,
+      "researchers": [
+        {
+          "slug": "dan-abudu",
+          "name": "Dan Abudu",
+          "honorific": "",
+          "department": "Software Engineering & Cybersecurity"
+        }
+      ],
+      "fields": [
+        "Cybersecurity"
+      ]
+    }
+  ],
+  "country_counts": {
+    "UK": 13,
+    "USA": 9,
+    "Germany": 8,
+    "Switzerland": 6,
+    "France": 6,
+    "Japan": 6,
+    "Spain": 6,
+    "Australia": 5,
+    "Canada": 5,
+    "Brazil": 5,
+    "China": 5,
+    "India": 4,
+    "Portugal": 3,
+    "Netherlands": 3,
+    "Belgium": 3,
+    "Israel": 2,
+    "Italy": 2,
+    "Pakistan": 2,
+    "Iran": 2,
+    "Hungary": 2,
+    "Russia": 2,
+    "Denmark": 1,
+    "Greece": 1,
+    "Egypt": 1,
+    "New Zealand": 1,
+    "Ireland": 1,
+    "Armenia": 1,
+    "Lebanon": 1,
+    "Saudi Arabia": 1,
+    "Peru": 1,
+    "Turkey": 1,
+    "Argentina": 1,
+    "Ukraine": 1,
+    "Poland": 1,
+    "Sweden": 1,
+    "Venezuela": 1,
+    "Bangladesh": 1,
+    "Malaysia": 1,
+    "Nigeria": 1,
+    "Ghana": 1
+  },
+  "collaborations": [
+    {
+      "researcher_slug": "lucy-bastin",
+      "institution": "University of Melbourne",
+      "country": "Australia",
+      "lat": -37.7963,
+      "lng": 144.9614,
+      "field": "Biodiversity Informatics"
+    },
+    {
+      "researcher_slug": "lucy-bastin",
+      "institution": "GBIF (Global Biodiversity Information Facility)",
+      "country": "Denmark",
+      "lat": 55.6867,
+      "lng": 12.57,
+      "field": "Open Data"
+    },
+    {
+      "researcher_slug": "lucy-bastin",
+      "institution": "NASA Goddard Space Flight Center",
+      "country": "USA",
+      "lat": 38.9929,
+      "lng": -76.8481,
+      "field": "Remote Sensing"
+    },
+    {
+      "researcher_slug": "lucy-bastin",
+      "institution": "CSIRO",
+      "country": "Australia",
+      "lat": -35.2809,
+      "lng": 149.13,
+      "field": "Environmental Science"
+    },
+    {
+      "researcher_slug": "lucy-bastin",
+      "institution": "University of Zurich",
+      "country": "Switzerland",
+      "lat": 47.3769,
+      "lng": 8.5417,
+      "field": "GIS"
+    },
+    {
+      "researcher_slug": "david-saad",
+      "institution": "Santa Fe Institute",
+      "country": "USA",
+      "lat": 35.7039,
+      "lng": -105.9382,
+      "field": "Complex Systems"
+    },
+    {
+      "researcher_slug": "david-saad",
+      "institution": "École Normale Supérieure",
+      "country": "France",
+      "lat": 48.8466,
+      "lng": 2.3444,
+      "field": "Statistical Physics"
+    },
+    {
+      "researcher_slug": "david-saad",
+      "institution": "Weizmann Institute of Science",
+      "country": "Israel",
+      "lat": 31.9082,
+      "lng": 34.8041,
+      "field": "Information Theory"
+    },
+    {
+      "researcher_slug": "david-saad",
+      "institution": "Tokyo Institute of Technology",
+      "country": "Japan",
+      "lat": 35.605,
+      "lng": 139.6831,
+      "field": "Neural Networks"
+    },
+    {
+      "researcher_slug": "jose-m-alcaraz-calero",
+      "institution": "Universidad de Murcia",
+      "country": "Spain",
+      "lat": 37.9864,
+      "lng": -1.13,
+      "field": "5G / Cloud"
+    },
+    {
+      "researcher_slug": "jose-m-alcaraz-calero",
+      "institution": "NIST",
+      "country": "USA",
+      "lat": 39.1329,
+      "lng": -77.2152,
+      "field": "Cybersecurity"
+    },
+    {
+      "researcher_slug": "jose-m-alcaraz-calero",
+      "institution": "University of Ottawa",
+      "country": "Canada",
+      "lat": 45.4231,
+      "lng": -75.6831,
+      "field": "Network Security"
+    },
+    {
+      "researcher_slug": "elizabeth-wanner",
+      "institution": "Universidade Federal de Ouro Preto",
+      "country": "Brazil",
+      "lat": -20.3855,
+      "lng": -43.5035,
+      "field": "Evolutionary Algorithms"
+    },
+    {
+      "researcher_slug": "elizabeth-wanner",
+      "institution": "University of Coimbra",
+      "country": "Portugal",
+      "lat": 40.2033,
+      "lng": -8.4103,
+      "field": "Metaheuristics"
+    },
+    {
+      "researcher_slug": "alina-patelli",
+      "institution": "Politecnico di Torino",
+      "country": "Italy",
+      "lat": 45.0632,
+      "lng": 7.6596,
+      "field": "Traffic Modelling"
+    },
+    {
+      "researcher_slug": "alina-patelli",
+      "institution": "TU Dortmund",
+      "country": "Germany",
+      "lat": 51.4924,
+      "lng": 7.4123,
+      "field": "Evolutionary Computing"
+    },
+    {
+      "researcher_slug": "maria-chli",
+      "institution": "ETH Zurich",
+      "country": "Switzerland",
+      "lat": 47.3769,
+      "lng": 8.548,
+      "field": "AI / Robotics"
+    },
+    {
+      "researcher_slug": "maria-chli",
+      "institution": "Massachusetts Institute of Technology",
+      "country": "USA",
+      "lat": 42.3601,
+      "lng": -71.0942,
+      "field": "Multi-Agent Systems"
+    },
+    {
+      "researcher_slug": "alexandros-giagkos",
+      "institution": "University of Sheffield",
+      "country": "UK",
+      "lat": 53.3811,
+      "lng": -1.4701,
+      "field": "Robotics"
+    },
+    {
+      "researcher_slug": "alexandros-giagkos",
+      "institution": "Aristotle University of Thessaloniki",
+      "country": "Greece",
+      "lat": 40.6296,
+      "lng": 22.9568,
+      "field": "UAVs"
+    },
+    {
+      "researcher_slug": "martin-rudorfer",
+      "institution": "Technical University of Munich",
+      "country": "Germany",
+      "lat": 48.1497,
+      "lng": 11.568,
+      "field": "Robotics"
+    },
+    {
+      "researcher_slug": "martin-rudorfer",
+      "institution": "DLR (German Aerospace Center)",
+      "country": "Germany",
+      "lat": 48.085,
+      "lng": 11.28,
+      "field": "Manipulation"
+    },
+    {
+      "researcher_slug": "shereen-fouad",
+      "institution": "Cairo University",
+      "country": "Egypt",
+      "lat": 30.0263,
+      "lng": 31.2079,
+      "field": "Medical Imaging"
+    },
+    {
+      "researcher_slug": "shereen-fouad",
+      "institution": "University of Toronto",
+      "country": "Canada",
+      "lat": 43.6629,
+      "lng": -79.3957,
+      "field": "Explainable AI"
+    },
+    {
+      "researcher_slug": "hassan-aqeel-khan",
+      "institution": "COMSATS University Islamabad",
+      "country": "Pakistan",
+      "lat": 33.7215,
+      "lng": 73.0433,
+      "field": "Medical AI"
+    },
+    {
+      "researcher_slug": "hassan-aqeel-khan",
+      "institution": "University of Auckland",
+      "country": "New Zealand",
+      "lat": -36.8523,
+      "lng": 174.7691,
+      "field": "Neuroscience"
+    },
+    {
+      "researcher_slug": "paul-grace",
+      "institution": "University of Lorraine",
+      "country": "France",
+      "lat": 48.6921,
+      "lng": 6.1844,
+      "field": "Distributed Systems"
+    },
+    {
+      "researcher_slug": "paul-grace",
+      "institution": "Trinity College Dublin",
+      "country": "Ireland",
+      "lat": 53.3439,
+      "lng": -6.2544,
+      "field": "IoT Interoperability"
+    },
+    {
+      "researcher_slug": "nitin-naik",
+      "institution": "University of New South Wales",
+      "country": "Australia",
+      "lat": -33.9173,
+      "lng": 151.2313,
+      "field": "Cybersecurity"
+    },
+    {
+      "researcher_slug": "nitin-naik",
+      "institution": "IIT Delhi",
+      "country": "India",
+      "lat": 28.5455,
+      "lng": 77.1926,
+      "field": "AI / Security"
+    },
+    {
+      "researcher_slug": "ulysses-bernardet",
+      "institution": "University of Geneva",
+      "country": "Switzerland",
+      "lat": 46.2044,
+      "lng": 6.1432,
+      "field": "Virtual Humans"
+    },
+    {
+      "researcher_slug": "ulysses-bernardet",
+      "institution": "University of Southern California",
+      "country": "USA",
+      "lat": 34.0224,
+      "lng": -118.2851,
+      "field": "Social Robotics"
+    },
+    {
+      "researcher_slug": "james-borg",
+      "institution": "University of Groningen",
+      "country": "Netherlands",
+      "lat": 53.2194,
+      "lng": 6.5665,
+      "field": "Cultural Evolution"
+    },
+    {
+      "researcher_slug": "roberto-alamino",
+      "institution": "Universidade de São Paulo",
+      "country": "Brazil",
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "field": "Complex Systems"
+    },
+    {
+      "researcher_slug": "roberto-alamino",
+      "institution": "Perimeter Institute",
+      "country": "Canada",
+      "lat": 43.4723,
+      "lng": -80.5449,
+      "field": "Quantum Computing"
+    },
+    {
+      "researcher_slug": "vitor-jesus",
+      "institution": "Universidade de Coimbra",
+      "country": "Portugal",
+      "lat": 40.2033,
+      "lng": -8.4103,
+      "field": "Blockchain"
+    },
+    {
+      "researcher_slug": "vitor-jesus",
+      "institution": "University of Lisbon",
+      "country": "Portugal",
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "field": "Privacy"
+    },
+    {
+      "researcher_slug": "lilit-hakobyan",
+      "institution": "Yerevan State University",
+      "country": "Armenia",
+      "lat": 40.1872,
+      "lng": 44.5152,
+      "field": "HCI"
+    },
+    {
+      "researcher_slug": "ricardo-melo-czekster",
+      "institution": "Pontifícia Universidade Católica do Rio Grande do Sul",
+      "country": "Brazil",
+      "lat": -30.0568,
+      "lng": -51.1761,
+      "field": "Cyber-Physical Systems"
+    },
+    {
+      "researcher_slug": "zhuangzhuang-dai",
+      "institution": "Xi'an Jiaotong University",
+      "country": "China",
+      "lat": 34.2658,
+      "lng": 108.9541,
+      "field": "Embedded Systems"
+    },
+    {
+      "researcher_slug": "chloe-barnes",
+      "institution": "University of Hertfordshire",
+      "country": "UK",
+      "lat": 51.7526,
+      "lng": -0.242,
+      "field": "Artificial Life"
+    },
+    {
+      "researcher_slug": "farzaneh-farhadi",
+      "institution": "Sharif University of Technology",
+      "country": "Iran",
+      "lat": 35.7035,
+      "lng": 51.3497,
+      "field": "Game Theory"
+    },
+    {
+      "researcher_slug": "luis-j-manso",
+      "institution": "Universidad de Extremadura",
+      "country": "Spain",
+      "lat": 38.9862,
+      "lng": -6.3442,
+      "field": "Robotics"
+    },
+    {
+      "researcher_slug": "luis-j-manso",
+      "institution": "Vrije Universiteit Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3333,
+      "lng": 4.8666,
+      "field": "Human-Robot Interaction"
+    },
+    {
+      "researcher_slug": "hai-wang",
+      "institution": "University of Aberdeen",
+      "country": "UK",
+      "lat": 57.1645,
+      "lng": -2.0991,
+      "field": "Semantic Web"
+    },
+    {
+      "researcher_slug": "hai-wang",
+      "institution": "Fudan University",
+      "country": "China",
+      "lat": 31.2993,
+      "lng": 121.5097,
+      "field": "Knowledge Graphs"
+    },
+    {
+      "researcher_slug": "amal-htait",
+      "institution": "University of Glasgow",
+      "country": "UK",
+      "lat": 55.8721,
+      "lng": -4.2883,
+      "field": "NLP"
+    },
+    {
+      "researcher_slug": "amal-htait",
+      "institution": "Lebanese University",
+      "country": "Lebanon",
+      "lat": 33.8547,
+      "lng": 35.8623,
+      "field": "Information Retrieval"
+    },
+    {
+      "researcher_slug": "aniko-ek%C3%A1rt",
+      "institution": "Eötvös Loránd University",
+      "country": "Hungary",
+      "lat": 47.4979,
+      "lng": 19.0402,
+      "field": "Evolutionary Computing"
+    },
+    {
+      "researcher_slug": "aniko-ek%C3%A1rt",
+      "institution": "University of Szeged",
+      "country": "Hungary",
+      "lat": 46.256,
+      "lng": 20.1414,
+      "field": "Genetic Algorithms"
+    },
+    {
+      "researcher_slug": "harry-goldingay",
+      "institution": "University of Edinburgh",
+      "country": "UK",
+      "lat": 55.9486,
+      "lng": -3.1999,
+      "field": "Machine Learning"
+    },
+    {
+      "researcher_slug": "damien-foster",
+      "institution": "Université Paris-Saclay",
+      "country": "France",
+      "lat": 48.709,
+      "lng": 2.17,
+      "field": "Statistical Physics"
+    },
+    {
+      "researcher_slug": "sourav-saha",
+      "institution": "IIT Kharagpur",
+      "country": "India",
+      "lat": 22.3149,
+      "lng": 87.3105,
+      "field": "Blockchain"
+    },
+    {
+      "researcher_slug": "sourav-saha",
+      "institution": "University of New South Wales",
+      "country": "Australia",
+      "lat": -33.9173,
+      "lng": 151.2313,
+      "field": "IoT Security"
+    },
+    {
+      "researcher_slug": "samara-mayhoub",
+      "institution": "Orange Labs",
+      "country": "France",
+      "lat": 48.8534,
+      "lng": 2.3488,
+      "field": "O-RAN / 5G"
+    },
+    {
+      "researcher_slug": "samara-mayhoub",
+      "institution": "Universitat Politècnica de Catalunya",
+      "country": "Spain",
+      "lat": 41.3887,
+      "lng": 2.1127,
+      "field": "Radio Access Networks"
+    },
+    {
+      "researcher_slug": "shahbaz-khan",
+      "institution": "COMSATS University Islamabad",
+      "country": "Pakistan",
+      "lat": 33.7215,
+      "lng": 73.0433,
+      "field": "Image Encryption"
+    },
+    {
+      "researcher_slug": "shahbaz-khan",
+      "institution": "King Abdulaziz University",
+      "country": "Saudi Arabia",
+      "lat": 21.4858,
+      "lng": 39.1925,
+      "field": "Machine Learning"
+    },
+    {
+      "researcher_slug": "andrew-mcmullan",
+      "institution": "University of Cambridge",
+      "country": "UK",
+      "lat": 52.2054,
+      "lng": 0.1132,
+      "field": "Fluid Dynamics"
+    },
+    {
+      "researcher_slug": "andrew-mcmullan",
+      "institution": "Technische Universität Berlin",
+      "country": "Germany",
+      "lat": 52.512,
+      "lng": 13.3268,
+      "field": "Computational Fluid Dynamics"
+    },
+    {
+      "researcher_slug": "phil-weber",
+      "institution": "University of Lausanne",
+      "country": "Switzerland",
+      "lat": 46.5197,
+      "lng": 6.6323,
+      "field": "Forensic Voice Comparison"
+    },
+    {
+      "researcher_slug": "phil-weber",
+      "institution": "Bundeskriminalamt (BKA)",
+      "country": "Germany",
+      "lat": 50.0742,
+      "lng": 8.6441,
+      "field": "Speaker Recognition"
+    },
+    {
+      "researcher_slug": "ziyang-wang",
+      "institution": "Peking University",
+      "country": "China",
+      "lat": 39.9987,
+      "lng": 116.316,
+      "field": "Medical Image Segmentation"
+    },
+    {
+      "researcher_slug": "ziyang-wang",
+      "institution": "University of Toronto",
+      "country": "Canada",
+      "lat": 43.6629,
+      "lng": -79.3957,
+      "field": "Vision Transformers"
+    },
+    {
+      "researcher_slug": "giorgio-morales",
+      "institution": "Pontificia Universidad Católica del Perú",
+      "country": "Peru",
+      "lat": -12.0699,
+      "lng": -77.079,
+      "field": "Satellite Imaging"
+    },
+    {
+      "researcher_slug": "giorgio-morales",
+      "institution": "German Aerospace Center (DLR)",
+      "country": "Germany",
+      "lat": 48.085,
+      "lng": 11.28,
+      "field": "Remote Sensing"
+    },
+    {
+      "researcher_slug": "ferhat-sadak",
+      "institution": "Istanbul Technical University",
+      "country": "Turkey",
+      "lat": 41.1055,
+      "lng": 29.0247,
+      "field": "Deep Learning"
+    },
+    {
+      "researcher_slug": "ferhat-sadak",
+      "institution": "Erasmus University Medical Center",
+      "country": "Netherlands",
+      "lat": 51.9091,
+      "lng": 4.4697,
+      "field": "Medical AI"
+    },
+    {
+      "researcher_slug": "alireza-rastegarpanah",
+      "institution": "KU Leuven",
+      "country": "Belgium",
+      "lat": 50.8786,
+      "lng": 4.7009,
+      "field": "Electric Vehicles"
+    },
+    {
+      "researcher_slug": "alireza-rastegarpanah",
+      "institution": "Sharif University of Technology",
+      "country": "Iran",
+      "lat": 35.7035,
+      "lng": 51.3497,
+      "field": "Robotics"
+    },
+    {
+      "researcher_slug": "amit-chattopadhyay",
+      "institution": "Jadavpur University",
+      "country": "India",
+      "lat": 22.4979,
+      "lng": 88.3714,
+      "field": "Statistical Physics"
+    },
+    {
+      "researcher_slug": "amit-chattopadhyay",
+      "institution": "Max Planck Institute for the Physics of Complex Systems",
+      "country": "Germany",
+      "lat": 51.0271,
+      "lng": 13.722,
+      "field": "Nonequilibrium Systems"
+    },
+    {
+      "researcher_slug": "juan-neirotti",
+      "institution": "Universidad Nacional de Córdoba",
+      "country": "Argentina",
+      "lat": -31.4135,
+      "lng": -64.1811,
+      "field": "Statistical Mechanics"
+    },
+    {
+      "researcher_slug": "juan-neirotti",
+      "institution": "Universidade de São Paulo",
+      "country": "Brazil",
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "field": "Opinion Dynamics"
+    },
+    {
+      "researcher_slug": "dmitry-nerukh",
+      "institution": "Novosibirsk State University",
+      "country": "Russia",
+      "lat": 54.8439,
+      "lng": 83.0925,
+      "field": "Molecular Dynamics"
+    },
+    {
+      "researcher_slug": "dmitry-nerukh",
+      "institution": "ETH Zurich",
+      "country": "Switzerland",
+      "lat": 47.3769,
+      "lng": 8.548,
+      "field": "Computational Biology"
+    },
+    {
+      "researcher_slug": "sotos-generalis",
+      "institution": "Kyoto University",
+      "country": "Japan",
+      "lat": 35.0261,
+      "lng": 135.7809,
+      "field": "Fluid Dynamics"
+    },
+    {
+      "researcher_slug": "sotos-generalis",
+      "institution": "Universidad Politécnica de Madrid",
+      "country": "Spain",
+      "lat": 40.3882,
+      "lng": -3.6277,
+      "field": "Turbulence"
+    },
+    {
+      "researcher_slug": "philip-trevelyan",
+      "institution": "Université Libre de Bruxelles",
+      "country": "Belgium",
+      "lat": 50.8126,
+      "lng": 4.3824,
+      "field": "Reaction-Diffusion"
+    },
+    {
+      "researcher_slug": "philip-trevelyan",
+      "institution": "University of Liège",
+      "country": "Belgium",
+      "lat": 50.5845,
+      "lng": 5.5653,
+      "field": "Chemical Engineering"
+    },
+    {
+      "researcher_slug": "laura-rebollo-neira",
+      "institution": "Universidad de Granada",
+      "country": "Spain",
+      "lat": 37.1773,
+      "lng": -3.5986,
+      "field": "Sparse Representation"
+    },
+    {
+      "researcher_slug": "laura-rebollo-neira",
+      "institution": "INRIA",
+      "country": "France",
+      "lat": 48.7028,
+      "lng": 2.1758,
+      "field": "Signal Processing"
+    },
+    {
+      "researcher_slug": "igor-yurkevich",
+      "institution": "Landau Institute for Theoretical Physics",
+      "country": "Russia",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "field": "Condensed Matter Physics"
+    },
+    {
+      "researcher_slug": "igor-yurkevich",
+      "institution": "Weizmann Institute of Science",
+      "country": "Israel",
+      "lat": 31.9082,
+      "lng": 34.8041,
+      "field": "Quantum Many-Body"
+    },
+    {
+      "researcher_slug": "paul-griffiths",
+      "institution": "University of Western Australia",
+      "country": "Australia",
+      "lat": -31.9806,
+      "lng": 115.8191,
+      "field": "Boundary Layer Flow"
+    },
+    {
+      "researcher_slug": "paul-griffiths",
+      "institution": "Keio University",
+      "country": "Japan",
+      "lat": 35.5481,
+      "lng": 139.6488,
+      "field": "Fluid Stability"
+    },
+    {
+      "researcher_slug": "jason-laurie",
+      "institution": "Observatoire de la Côte d'Azur",
+      "country": "France",
+      "lat": 43.7266,
+      "lng": 7.403,
+      "field": "Wave Turbulence"
+    },
+    {
+      "researcher_slug": "jason-laurie",
+      "institution": "University of Warwick",
+      "country": "UK",
+      "lat": 52.3793,
+      "lng": -1.5617,
+      "field": "Turbulence"
+    },
+    {
+      "researcher_slug": "andrew-cross",
+      "institution": "Fraunhofer Institute for Solar Energy Systems",
+      "country": "Germany",
+      "lat": 47.9987,
+      "lng": 7.846,
+      "field": "Power Electronics"
+    },
+    {
+      "researcher_slug": "andrew-cross",
+      "institution": "University of Waterloo",
+      "country": "Canada",
+      "lat": 43.4723,
+      "lng": -80.5449,
+      "field": "DC-DC Converters"
+    },
+    {
+      "researcher_slug": "richard-martin",
+      "institution": "Imperial College London",
+      "country": "UK",
+      "lat": 51.4988,
+      "lng": -0.1749,
+      "field": "Biomaterials"
+    },
+    {
+      "researcher_slug": "richard-martin",
+      "institution": "University of California San Francisco",
+      "country": "USA",
+      "lat": 37.7631,
+      "lng": -122.4586,
+      "field": "Bioglass / Tissue Engineering"
+    },
+    {
+      "researcher_slug": "richard-nock",
+      "institution": "Toshiba Research Europe",
+      "country": "UK",
+      "lat": 52.2054,
+      "lng": 0.1132,
+      "field": "Quantum Cryptography"
+    },
+    {
+      "researcher_slug": "richard-nock",
+      "institution": "Tohoku University",
+      "country": "Japan",
+      "lat": 38.2543,
+      "lng": 140.8741,
+      "field": "Quantum Key Distribution"
+    },
+    {
+      "researcher_slug": "ian-phillips",
+      "institution": "Fujitsu Laboratories",
+      "country": "Japan",
+      "lat": 35.6895,
+      "lng": 139.6917,
+      "field": "Photonics"
+    },
+    {
+      "researcher_slug": "ian-phillips",
+      "institution": "École Polytechnique Fédérale de Lausanne",
+      "country": "Switzerland",
+      "lat": 46.5197,
+      "lng": 6.566,
+      "field": "Optical Communications"
+    },
+    {
+      "researcher_slug": "petro-lutsyk",
+      "institution": "Ivan Franko National University of Lviv",
+      "country": "Ukraine",
+      "lat": 49.8397,
+      "lng": 24.0297,
+      "field": "Organic Electronics"
+    },
+    {
+      "researcher_slug": "petro-lutsyk",
+      "institution": "Jagiellonian University",
+      "country": "Poland",
+      "lat": 50.0647,
+      "lng": 19.945,
+      "field": "Photoluminescence"
+    },
+    {
+      "researcher_slug": "alex-rozhin",
+      "institution": "Cambridge Graphene Centre",
+      "country": "UK",
+      "lat": 52.2054,
+      "lng": 0.1132,
+      "field": "Carbon Nanotubes"
+    },
+    {
+      "researcher_slug": "alex-rozhin",
+      "institution": "National Institute for Materials Science",
+      "country": "Japan",
+      "lat": 36.0516,
+      "lng": 140.1245,
+      "field": "Fiber Lasers"
+    },
+    {
+      "researcher_slug": "dan-dai",
+      "institution": "Tsinghua University",
+      "country": "China",
+      "lat": 40.0047,
+      "lng": 116.3221,
+      "field": "Deep Learning"
+    },
+    {
+      "researcher_slug": "dan-dai",
+      "institution": "University of Illinois Urbana-Champaign",
+      "country": "USA",
+      "lat": 40.102,
+      "lng": -88.2272,
+      "field": "Machine Learning"
+    },
+    {
+      "researcher_slug": "thomas-harvey-ball",
+      "institution": "University of Oxford",
+      "country": "UK",
+      "lat": 51.7548,
+      "lng": -1.2544,
+      "field": "Cybersecurity"
+    },
+    {
+      "researcher_slug": "rachel-dodd",
+      "institution": "Karolinska Institutet",
+      "country": "Sweden",
+      "lat": 59.3505,
+      "lng": 18.0341,
+      "field": "Digital Health"
+    },
+    {
+      "researcher_slug": "nestor-leal-lopez",
+      "institution": "Universidad Simón Bolívar",
+      "country": "Venezuela",
+      "lat": 10.4806,
+      "lng": -66.9036,
+      "field": "Wireless Communications"
+    },
+    {
+      "researcher_slug": "nestor-leal-lopez",
+      "institution": "Universitat Politècnica de València",
+      "country": "Spain",
+      "lat": 39.4825,
+      "lng": -0.345,
+      "field": "Signal Processing"
+    },
+    {
+      "researcher_slug": "jahid-ali",
+      "institution": "Bangladesh University of Engineering and Technology",
+      "country": "Bangladesh",
+      "lat": 23.726,
+      "lng": 90.394,
+      "field": "Network Security"
+    },
+    {
+      "researcher_slug": "jahid-ali",
+      "institution": "University of Malaya",
+      "country": "Malaysia",
+      "lat": 3.1209,
+      "lng": 101.6535,
+      "field": "Intrusion Detection"
+    },
+    {
+      "researcher_slug": "adebayo-daniel-omotola",
+      "institution": "University of Lagos",
+      "country": "Nigeria",
+      "lat": 6.5158,
+      "lng": 3.3898,
+      "field": "Artificial Intelligence"
+    },
+    {
+      "researcher_slug": "xuhan-zhang",
+      "institution": "Peking University",
+      "country": "China",
+      "lat": 39.9987,
+      "lng": 116.316,
+      "field": "NLP"
+    },
+    {
+      "researcher_slug": "xuhan-zhang",
+      "institution": "University of Edinburgh",
+      "country": "UK",
+      "lat": 55.9486,
+      "lng": -3.1999,
+      "field": "Knowledge Representation"
+    },
+    {
+      "researcher_slug": "diego-souza",
+      "institution": "Universidade Federal do Rio Grande do Sul",
+      "country": "Brazil",
+      "lat": -30.0346,
+      "lng": -51.2177,
+      "field": "Formal Methods"
+    },
+    {
+      "researcher_slug": "dr-roy-benson",
+      "institution": "IEEE Education Society",
+      "country": "USA",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "field": "Engineering Education"
+    },
+    {
+      "researcher_slug": "abinaya-sowriraghavan",
+      "institution": "Indian Institute of Technology Madras",
+      "country": "India",
+      "lat": 12.9915,
+      "lng": 80.2337,
+      "field": "Healthcare AI"
+    },
+    {
+      "researcher_slug": "maurizio-catucci",
+      "institution": "University of Bari",
+      "country": "Italy",
+      "lat": 41.1171,
+      "lng": 16.8719,
+      "field": "Network Forensics"
+    },
+    {
+      "researcher_slug": "harry-flynn",
+      "institution": "Alan Turing Institute",
+      "country": "UK",
+      "lat": 51.531,
+      "lng": -0.123,
+      "field": "Explainable AI"
+    },
+    {
+      "researcher_slug": "dan-abudu",
+      "institution": "University of Ghana",
+      "country": "Ghana",
+      "lat": 5.6502,
+      "lng": -0.1962,
+      "field": "Machine Learning"
+    },
+    {
+      "researcher_slug": "dan-abudu",
+      "institution": "Carnegie Mellon University",
+      "country": "USA",
+      "lat": 40.4433,
+      "lng": -79.9436,
+      "field": "Cybersecurity"
+    }
+  ]
+}
