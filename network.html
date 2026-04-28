@@ -177,7 +177,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     ? '#7b5ea7' : '#1a6fad';
   const maxPubs = d3.max(network.nodes, d => d.pub_count) || 1;
   // Node radius scales with publication count
-  const radius = d => 8 + (d.pub_count / maxPubs) * 18;
+  const radius = d => 5 + (d.pub_count / maxPubs) * 10;
   const maxWeight = d3.max(network.edges, e => e.weight) || 1;
 
   const svg = d3.select('#network-svg');
@@ -186,16 +186,25 @@ document.addEventListener('DOMContentLoaded', async () => {
   let currentMinWeight = 2;
   let frozen = false; // tracks whether the layout is frozen
 
+  // Map each department to a quadrant centre so nodes cluster by department
+  const deptTarget = d => {
+    if (d.department.includes('AI') || d.department.includes('Robotic'))   return { x: w * 0.72, y: h * 0.28 };
+    if (d.department.includes('Mathematics'))                               return { x: w * 0.28, y: h * 0.72 };
+    if (d.department.includes('Electronics'))                               return { x: w * 0.72, y: h * 0.72 };
+    return { x: w * 0.28, y: h * 0.28 }; // Software Eng & Cybersecurity
+  };
+
   // Rebuild the whole visualisation when the weight filter changes
   function buildViz(minWeight) {
     g.selectAll('*').remove();
 
-    // Filter out edges below the minimum shared-topic threshold
+
+
+    // Filter edges by minimum shared-topic weight
     const filteredEdges = network.edges.filter(e => e.weight >= minWeight);
-    // Only include nodes that have at least one visible edge
-    const connectedIds = new Set();
-    filteredEdges.forEach(e => { connectedIds.add(e.source); connectedIds.add(e.target); });
-    const filteredNodes = network.nodes.filter(n => connectedIds.has(n.id));
+
+    // All nodes are shown (even isolated ones stay in their dept quadrant)
+    const filteredNodes = network.nodes;
 
     const nodeById = new Map(filteredNodes.map(n => [n.id, n]));
     const links = filteredEdges.map(e => ({
@@ -204,18 +213,19 @@ document.addEventListener('DOMContentLoaded', async () => {
       target: e.target
     })).filter(e => nodeById.has(e.source) && nodeById.has(e.target));
 
-    // D3 force simulation - link distance shorter when more topics shared
+    // Department clustering: forceX/Y pull each node toward its dept quadrant
     const sim = d3.forceSimulation(filteredNodes)
-      .force('link', d3.forceLink(links).id(d => d.id).distance(d => 120 - d.weight * 8))
-      .force('charge', d3.forceManyBody().strength(-180))
-      .force('center', d3.forceCenter(w / 2, h / 2))
-      .force('collide', d3.forceCollide(d => radius(d) + 6));
+      .force('link',    d3.forceLink(links).id(d => d.id).distance(55))
+      .force('charge',  d3.forceManyBody().strength(-120))
+      .force('x',       d3.forceX(d => deptTarget(d).x).strength(0.12))
+      .force('y',       d3.forceY(d => deptTarget(d).y).strength(0.12))
+      .force('collide', d3.forceCollide(d => radius(d) + 8));
 
     // Draw edges first so they appear behind nodes
     const linkEls = g.append('g').selectAll('line')
       .data(links).join('line')
       .attr('class', 'network-link')
-      .attr('stroke-width', d => 0.8 + (d.weight / maxWeight) * 3.5)
+      .attr('stroke-width', 1)
       .style('cursor', 'pointer')
       .on('mouseover', (event, d) => {
         // Show which topics are shared on the edge info strip below the graph

@@ -135,6 +135,8 @@ a:hover { text-decoration: underline; }
   font-size: 1rem;
   outline: none;
   box-shadow: var(--shadow-lg);
+  color: var(--text);
+  background: #fff;
 }
 
 /* magnifying glass icon positioned inside the input */
@@ -805,23 +807,26 @@ a:hover { text-decoration: underline; }
   transition: r 0.2s;
 }
 
-/* node labels (surnames) - pointer-events none so they don't block hover on circles */
+/* node labels - hidden by default, shown only on hover */
 .network-node text {
   font-size: 10px;
   pointer-events: none;
   fill: var(--text);
+  opacity: 0;
+  transition: opacity 0.15s;
 }
 
 /* edges between nodes */
 .network-link {
-  stroke: #cbd5e1;
-  stroke-opacity: 0.6;
+  stroke: #94a3b8;
+  stroke-opacity: 0.3;
 }
 
-/* highlighted node gets a gold ring; dimmed nodes/edges fade out */
+/* highlighted node gets a gold ring and shows its label; dimmed nodes/edges fade out */
 .network-node.highlighted circle { stroke-width: 4px; stroke: var(--aston-gold); }
-.network-node.dimmed circle { opacity: 0.25; }
-.network-link.dimmed { opacity: 0.05; }
+.network-node.highlighted text { opacity: 1; }
+.network-node.dimmed circle { opacity: 0.15; }
+.network-link.dimmed { opacity: 0.03; }
 
 /* tab bar on the researcher profile page */
 .tabs {
