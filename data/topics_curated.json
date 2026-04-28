@@ -204,13 +204,13 @@
       {
         "slug": "tony-clark",
         "name": "Tony Clark",
-        "department": "Electronics & Computer Engineering",
+        "department": "Software Engineering & Cybersecurity",
         "role": "Deputy Dean"
       },
       {
         "slug": "dan-dai",
         "name": "Dan Dai",
-        "department": "Electronics & Computer Engineering",
+        "department": "Applied AI & Robotics",
         "role": "Lecturer"
       },
       {
@@ -636,7 +636,7 @@
       {
         "slug": "tony-clark",
         "name": "Tony Clark",
-        "department": "Electronics & Computer Engineering",
+        "department": "Software Engineering & Cybersecurity",
         "role": "Deputy Dean"
       },
       {
@@ -1002,7 +1002,7 @@
       {
         "slug": "dan-dai",
         "name": "Dan Dai",
-        "department": "Electronics & Computer Engineering",
+        "department": "Applied AI & Robotics",
         "role": "Lecturer"
       }
     ]

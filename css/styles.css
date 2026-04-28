@@ -135,9 +135,10 @@ a:hover { text-decoration: underline; }
   font-size: 1rem;
   outline: none;
   box-shadow: var(--shadow-lg);
-  color: var(--text);
-  background: #fff;
+  color: #1a1a2e;
+  background: #ffffff;
 }
+.search-wrapper input::placeholder { color: #94a3b8; }
 
 /* magnifying glass icon positioned inside the input */
 .search-wrapper .search-icon {
@@ -187,7 +188,7 @@ a:hover { text-decoration: underline; }
   background: var(--border);
 }
 
-.search-result-item .result-info strong { font-size: 0.9rem; display: block; }
+.search-result-item .result-info strong { font-size: 0.9rem; display: block; color: #1a1a2e; }
 .search-result-item .result-info span { font-size: 0.8rem; color: var(--text-muted); }
 
 /* centred content wrapper used on all pages */
@@ -323,7 +324,7 @@ a:hover { text-decoration: underline; }
   flex-shrink: 0;
 }
 
-.researcher-card .card-name { font-size: 1rem; font-weight: 700; line-height: 1.3; }
+.researcher-card .card-name { font-size: 1rem; font-weight: 700; line-height: 1.3; color: #1a1a2e; }
 .researcher-card .card-role { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.2rem; }
 .researcher-card .card-dept {
   font-size: 0.75rem;
@@ -530,7 +531,7 @@ a:hover { text-decoration: underline; }
   flex-shrink: 0;
 }
 
-.profile-info h1 { font-size: 1.8rem; font-weight: 800; }
+.profile-info h1 { font-size: 1.8rem; font-weight: 800; color: #1a1a2e; }
 .profile-info .profile-honorific { color: var(--text-muted); margin-bottom: 0.25rem; }
 .profile-info .profile-role { font-size: 1rem; color: var(--text-muted); margin-bottom: 0.5rem; }
 .profile-info .profile-dept-badge {
